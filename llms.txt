@@ -2,19 +2,23 @@
 
 > Buckleson builds blockchain infrastructure for agentic security. We protect AI agents, LLMs and AI teams, and build private chains for finance applications.
 
+Buckleson is the parent company of Hyper-0x and Pavii.
+- [Hyper-0x](https://hyper0x.org/): the app, an interface for AI coding agents.
+- [Pavii](https://www.pavii.tech/): connects your AI systems, trains models on your code and runs them in your own cloud.
+
 - Who we are: A company that builds blockchain infrastructure for agentic security, on its own blockchain.
 - What we build: Security for AI agents and LLMs, custom blockchains, asset tokenization, and crypto wallets and exchanges.
 - Main product: Hyper 0X: a permissioned, post-quantum-resistant L1 with a private L2 for every customer.
-- Products: Hyper 0X, Pavii and Hyper Wallet & SDKs. H0X Pay and HyperRun are coming soon.
+- Products: Hyper 0X, Pavii and Hyper Wallet & SDKs. We also build H0X Pay and HyperRun.
 - Who it is for: Teams that run AI agents, and banks, fintechs and asset issuers.
 - How to start: Book a 30-minute call. Then we plan a pilot on your own L2.
 
 ## About
 
-- [About Buckleson](https://buckleson.com/about/): Buckleson started with a crypto wallet, Hyper Wallet. To remove the hidden charges that many wallets add, it built its own blockchain, Hyper 0X, with an order book inside its consensus. Hyper 0X is modular, like microservices: a private L2 for each application and one shared L1 for settlement and audit. L3s on top of an L2 are coming soon. Buckleson also builds Pavii, which keeps a receipt of every agent action on Hyper 0X.
+- [About Buckleson](https://buckleson.com/about/): Buckleson started with a crypto wallet, Hyper Wallet. To remove the hidden charges that many wallets add, it built its own blockchain, Hyper 0X, with an order book inside its consensus. Hyper 0X is modular, like microservices: a private L2 for each application and one shared L1 for settlement and audit. We also build L3 chains to run on top of an L2, and security for AI agents that keeps a receipt of every agent action on Hyper 0X.
 - Founder: Vijay Tadepalli, Founder.
 - Belief: We believe blockchain is one of the most underrated technologies. Payments are only the start.
-- What we do now: Protecting AI with blockchain (Pavii); Stablecoin payments (Hyper Wallet and H0X Pay); Faster L1 and L2 chains (Hyper 0X); Tools for builders and their AI agents (SDKs and MCP).
+- What we do now: Protecting AI with blockchain (AI-agent security); Stablecoin payments (Hyper Wallet and H0X Pay); Faster L1 and L2 chains (Hyper 0X); Tools for builders and their AI agents (SDKs and MCP).
 - Mission: Solve what a database cannot. We use blockchain where a normal database is not enough: records that many companies share, privacy with proof, and ownership that everyone can check.
 - Vision: Records that nobody can secretly change. We want critical systems to run on shared records that nobody can secretly edit, while each person keeps control of their own data.
 - Goal: A blockchain for every application. We want any company to start its own chain as easily as a cloud server. Each application gets a private L2, with settlement and audit on one shared L1.
@@ -24,11 +28,10 @@
 ## Products
 
 - [Hyper 0X](https://buckleson.com/products/hyper-0x/): Our own L1 blockchain, with a private L2 for every customer.
-- [Pavii](https://buckleson.com/products/pavii/): Security gates and tamper-proof receipts for every AI agent.
+- [Pavii](https://buckleson.com/products/pavii/): Your AI systems, connected and trained on your code.
 - [Hyper Wallet & SDKs](https://buckleson.com/products/hyper-wallet/): A wallet and an exchange in one app, plus SDKs to launch your own.
-- [H0X Pay](https://buckleson.com/products/h0x-pay/): Pay, get paid and invest a slice of every payment. Coming soon.
-- [HyperRun](https://buckleson.com/products/hyperrun/): A realistic FPS where you play, predict and earn. Coming soon.
-- [pavii.tech](https://www.pavii.tech/): the Pavii website, with the agentic security product, research and the agentic security FAQ.
+- [H0X Pay](https://buckleson.com/products/h0x-pay/): Pay, get paid and invest a slice of every payment.
+- [HyperRun](https://buckleson.com/products/hyperrun/): A realistic FPS where you play, predict and earn.
 
 ## Services
 
@@ -42,9 +45,15 @@
 
 ## Guides
 
+- [How Do You Give an AI Agent a Wallet With Limits?](https://buckleson.com/blog/ai-agent-wallet-limits/): Spend permissions, Safe allowances, wallet policies and virtual cards: how each limits an AI agent, how to revoke access and which receipts to keep.
+- [Do AI Agents Need a Blockchain?](https://buckleson.com/blog/do-ai-agents-need-blockchain/): Most AI agents do not need a blockchain. See what blockchain for AI agents means, when a signed log is enough and when others must verify the record.
+- [Post-Quantum Migration for AI Agent Systems](https://buckleson.com/blog/post-quantum-migration-ai-agents/): Migrate AI agent systems to post-quantum cryptography: inventory every key and signature, protect long-lived data first, then move in tested steps.
+- [Can Blockchain Verify AI-Generated Content?](https://buckleson.com/blog/verify-ai-generated-content-blockchain/): A blockchain can show that a file is unchanged since a given time and which key registered it. It cannot tell whether AI made it. See how to check content.
+- [What Is Agentic Commerce and What Does Blockchain Add?](https://buckleson.com/blog/what-is-agentic-commerce/): Agentic commerce means AI agents that buy for people and companies. See how it works, what a blockchain adds, its limits and when a normal payment is enough.
 - [What Can Blockchain Do Beyond Payments and Crypto?](https://buckleson.com/blog/blockchain-use-cases-beyond-payments/): Blockchain does far more than payments. See 8 real use cases, from private identity proofs and shared processes to tokenized assets, and when a database wins.
 - [Blockchain vs Database: When Do You Need a Blockchain?](https://buckleson.com/blog/blockchain-vs-database/): Blockchain vs database: use a blockchain only when several parties write to one record and none of them trusts one owner. See the checklist and trade-offs.
 - [What Is Compliance as Code on a Blockchain?](https://buckleson.com/blog/compliance-as-code-blockchain/): Compliance as code turns KYC checks, limits and approvals into rules that a blockchain runs before each transaction. See how it works and where it falls short.
+- [How Do AI Agents Pay? x402, AP2, ACP and Card Networks](https://buckleson.com/blog/how-ai-agents-pay/): AI agents can pay through x402, AP2, ACP or card network programmes. See what each one does, which limits to set and when a normal payment is enough.
 - [What Is MEV and How Can a Wallet Protect Users?](https://buckleson.com/blog/mev-protection-explained/): MEV is the profit that bots take when they place trades around a pending swap. See how sandwich attacks work and how a wallet protects users from them.
 - [MPC vs Multisig Wallets: Which Is Safer?](https://buckleson.com/blog/mpc-vs-multisig-wallets/): MPC wallets split one key into shares, and multisig wallets need several full keys. Neither is always safer. Compare theft risk, recovery, approvals and costs.
 - [What Is Proof of Reserve for Tokenized Assets?](https://buckleson.com/blog/proof-of-reserve-explained/): Proof of reserve shows that real assets back every token in circulation. See how it works, where it falls short and how to build it into a tokenized asset.
@@ -62,7 +71,7 @@
 - [What Is AI Agent Memory Poisoning?](https://buckleson.com/blog/ai-agent-memory-poisoning/): AI agent memory poisoning plants false facts or hidden orders in what an agent remembers. See how it spreads, how to protect memory writes and how to recover.
 - [AI Agent Tool Calling: How to Secure Every Function Call](https://buckleson.com/blog/ai-agent-tool-calling-security/): Tool calling lets AI agents act, and lets attackers act through them. Protect every call with allow-lists, argument checks, least privilege and egress rules.
 - [What Is an AI Bill of Materials (AI-BOM)?](https://buckleson.com/blog/ai-bill-of-materials/): An AI bill of materials lists every model, dataset, package, MCP server and skill that your agents use. Learn how to pin, check and gate each part.
-- [Asset Tokenization: How to Launch Tokenized Real-World Assets](https://buckleson.com/blog/asset-tokenization-guide/): A plain guide: what asset tokenization is, the five steps to launch tokenized gold, funds, invoices or property, and how compliance and settlement work.
+- [Asset Tokenization: How to Launch Tokenized Real Assets](https://buckleson.com/blog/asset-tokenization-guide/): A plain guide: what asset tokenization is, the five steps to launch tokenized gold, funds, invoices or property, and how compliance and settlement work.
 - [Blockchain Data Encryption: The Four Layers That Matter](https://buckleson.com/blog/blockchain-data-encryption-four-layers/): Blockchain data encryption in four layers: in transit, in use, on the ledger and at rest. What each layer protects against, and how Hyper 0X applies all four.
 - [Blockchain Finality Explained: When Is a Payment Final?](https://buckleson.com/blog/blockchain-finality-explained/): Blockchain finality explained: probabilistic vs deterministic finality, what a reorg is, and why payments and settlement need transactions final in one pass.
 - [Blockchain Payments for Merchants: How to Accept Them](https://buckleson.com/blog/blockchain-payments-for-merchants/): How merchants can accept blockchain payments: checkout flow, settlement and finality, stablecoins versus volatile coins, fees, refunds and compliance basics.
@@ -84,8 +93,8 @@
 - [What Is Prompt Injection? Examples and How to Stop It](https://buckleson.com/blog/what-is-prompt-injection/): Prompt injection hides instructions in text that an AI agent reads. See direct and indirect attacks, real examples and the layered defences that stop them.
 - [Account Abstraction: Blockchain Without Seed Phrases](https://buckleson.com/blog/account-abstraction-no-seed-phrases/): What account abstraction is and why it matters. Users sign in with a face scan and need no gas tokens. Limits and recovery after a lost phone are built in.
 - [Dynamic Blocks: Fast When Quiet, No Backlog at Peaks](https://buckleson.com/blog/dynamic-blocks/): Dynamic blocks explained: fixed-size blocks build backlogs on busy days. Hyper 0X lets each L2 grow and shrink its blocks with demand, so payments never queue.
-- [Private L2 vs Public Blockchain: Which Should an Enterprise Use?](https://buckleson.com/blog/private-l2-vs-public-blockchain/): Public blockchain, private chain or a private L2? Compare privacy, control, finality, cost and interoperability to pick the right option for your business.
-- [Proof of Execution: Turning AI from a Black Box into a Record](https://buckleson.com/blog/proof-of-execution-ai/): Traditional logs cannot prove what an AI actually did. Signed, chained receipts on a blockchain give compliance, billing and disputes one verifiable record.
+- [Private L2 vs Public Blockchain: Which Should You Use?](https://buckleson.com/blog/private-l2-vs-public-blockchain/): Public blockchain, private chain or a private L2? Compare privacy, control, finality, cost and interoperability to pick the right option for your business.
+- [Blockchain Audit Trail: When Do You Need One?](https://buckleson.com/blog/proof-of-execution-ai/): A blockchain audit trail is a signed, chained record with fingerprints on a shared ledger. See when you need one, what to record and how to verify it.
 - [How to Launch Your Own Crypto Wallet: Build vs White-Label](https://buckleson.com/blog/how-to-launch-a-crypto-wallet/): Can a bank or fintech build a crypto wallet from scratch, or is a white-label wallet SDK the better path? Features, security, costs and timelines compared.
 - [Atomic Settlement: Both Legs or Neither](https://buckleson.com/blog/atomic-settlement/): What atomic settlement is and why Herstatt risk still matters. Hyper Wallet runs an order book inside Hyper 0X consensus to settle every trade in one step.
 - [How to Secure AI Agents: 8 Attacks and How to Stop Them](https://buckleson.com/blog/how-to-secure-ai-agents/): AI agents need deep access to be useful. Learn the eight attacks that target them, from prompt injection to log tampering, and how to stop each one.

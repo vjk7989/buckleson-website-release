@@ -10,6 +10,8 @@ URL: https://buckleson.com/about/
 
 Buckleson builds blockchain infrastructure for agentic security. We are not a crypto company. We rebuild systems where traditional technology cannot solve the problem, such as shared records, private data and payments that must be safe and cheap. Today, we use blockchain to protect the new, AI-driven internet.
 
+Buckleson is the parent company of Hyper-0x (https://hyper0x.org/) and Pavii (https://www.pavii.tech/).
+
 Founder: Vijay Tadepalli, Founder.
 
 ### Our story
@@ -20,11 +22,11 @@ Founder: Vijay Tadepalli, Founder.
 
 - So we built our own blockchain. Hyper 0X runs an order book inside its consensus. The chain matches buy and sell orders itself, like an exchange that no single party runs. Users pay one fee, not two.
 
-- We fixed the blockchain trilemma. Most blockchains give up decentralization, scalability or security. We took an idea from microservices. Each application or policy gets its own L2, and one shared L1 does the final settlement and audit. L3s on top of an L2 are coming soon.
+- We fixed the blockchain trilemma. Most blockchains give up decentralization, scalability or security. We took an idea from microservices. Each application or policy gets its own L2, and one shared L1 does the final settlement and audit. We also build L3 chains to run on top of an L2.
 
 - Then we saw it was never only about payments. A record that nobody can secretly change is useful far beyond money. We took Hyper 0X to tokenized assets, to processes that many companies share, and to identity checks that keep personal data private.
 
-- Today, we build security for AI agents. AI agents now read files, call tools and move money, and people give them private data every day. Pavii puts every agent call through six gates and keeps a receipt on Hyper 0X that nobody can secretly change. All our work comes together here.
+- Today, we build security for AI agents. AI agents now read files, call tools and move money, and people give them private data every day. Our security gateway puts every agent call through six gates and keeps a receipt on Hyper 0X that nobody can secretly change. All our work comes together here.
 
 We believe blockchain is one of the most underrated technologies. Payments are only the start.
 
@@ -68,7 +70,7 @@ Q: What can a blockchain do besides payments?
 A: A blockchain can prove a fact without showing private data. It lets many companies run one process on a shared record. It splits large assets into small units that owners can verify. It also runs rules before a transaction executes and keeps a record of AI agent actions that nobody can secretly change.
 
 Q: How does Hyper 0X handle the blockchain trilemma?
-A: Hyper 0X splits the work, like microservices. Each application gets its own L2, so it can grow alone, and L3s on top of an L2 are coming soon. The shared L1 does the final settlement and audit with leaderless consensus, so no single node sets the order of transactions.
+A: Hyper 0X splits the work, like microservices. Each application gets its own L2, so it can grow alone, and we also build L3 chains to run on top of an L2. The shared L1 does the final settlement and audit with leaderless consensus, so no single node sets the order of transactions.
 
 ---
 
@@ -96,13 +98,13 @@ Hyper 0X is the blockchain that Buckleson built from the start. Each customer ge
 
 - Encryption: TLS 1.3 with hybrid X25519 and ML-KEM-768, AES-256-GCM, a separate encrypted payload for each party, and master keys in an HSM.
 
-- Smart contracts: Write contracts in Rust today. A TypeScript framework is in development. Deploy to the L1 or to any L2. Upgrades need approval.
+- Smart contracts: Write contracts in Rust today. We also build a TypeScript framework. Deploy to the L1 or to any L2. Upgrades need approval.
 
 - AI audit trail: The chain can record AI decisions and actions as signed, chained transactions for audits, billing and disputes.
 
 - Network type: A permissioned L1. Each customer has an L2 that posts its state roots to the L1.
 
-- L3s (coming soon): An L3 will run on top of an L2, for one application or one policy. It will settle on its L2, and the L2 settles on the L1.
+- L3 chains: We build L3 chains. An L3 will run on top of an L2, for one application or one policy. It will settle on its L2, and the L2 settles on the L1.
 
 Q: What is Hyper 0X?
 A: Hyper 0X is an enterprise blockchain that Buckleson built. It is a permissioned L1 with deterministic finality and post-quantum-resistant encryption. Every customer runs on its own private L2.
@@ -119,40 +121,34 @@ A: Yes. Buckleson sets up an L2 for you with your own sequencer, compliance rule
 
 URL: https://buckleson.com/products/pavii/
 
-Pavii sits between your AI agents and your systems. Every call from Claude, Codex, ChatGPT, Grok or your own agents passes six security gates. The rules and the receipts are on Hyper 0X, so nobody can secretly change or delete a record of what an agent did. Pavii also cuts token use by 30 to 60 percent.
+Pavii connects your AI systems, trains models on your code and runs them in your own cloud. Pavii builds AI services with our products: an interoperability layer, RL pipelines, custom models, and optimized and private inference.
 
-- Connect any agent: Connect Claude, Claude Code, Codex, ChatGPT, Grok, OpenCode and your own agents through one gateway.
+- Interoperability layer: One shared place where your models, agents, tools and business systems reach each other, under the same access rules and records.
 
-- Blocks prompt injection: Pavii treats untrusted text as data, not as instructions. A detector finds injected instructions, and a contract on the chain stops them.
+- RL pipelines: RL means reinforcement learning. Tests and feedback from real use become training, so a model improves on your code.
 
-- Stops data leaks: A privacy gate removes personal data and secrets before a model can see them.
+- Custom models: Models trained on your own code, so they learn how your systems work.
 
-- Tamper-proof receipts: Pavii chains each log entry to the one before it and anchors the chain on Hyper 0X. If someone deletes an entry, you see exactly what is missing.
+- Optimized inference: Inference is the moment a model answers. We tune model format, batching, caching and routing for your model and workflow.
 
-- Fewer tokens: On a measured Claude Code task, agents used 30 to 60 percent fewer tokens.
+- Private inference: We build inference for your own models in your own cloud, so prompts, data and model stay inside it.
 
-- Kill switch for rogue agents: An agent that breaks rules moves from observed, to restricted, to stopped. A person can stop any agent at any time.
+- Connect: Each system connects to the interoperability layer once.
 
-- Prompt injection: Pavii finds and blocks injected instructions in web pages, files and tool output.
+- Train: An RL pipeline turns tests and feedback from your codebase into training.
 
-- Sensitive data leaks: Pavii removes personal data and secrets from what goes in and from what comes out.
+- Run: The models run in your own cloud, with inference tuned to your traffic.
 
-- Supply chain: Every new package or MCP server must pass an allow-list, a pinned hash or a sandbox test.
-
-- Unsafe output: Pavii removes scripts and secrets from agent output before delivery.
-
-- Excessive agency: An egress smart contract on Hyper 0X decides what an agent can send and do.
-
-- Runaway cost: Budgets and MCP compaction keep token use under control.
+- Decentralized private inference: We build inference that is spread over several machines that you choose.
 
 Q: What does Pavii do?
-A: Pavii is a security gateway for AI agents. It checks every agent call against six gates: injection, privacy, supply chain, budget, egress and output. It records the rules and the receipts on the Hyper 0X blockchain.
+A: Pavii connects your AI systems, trains models on your code and runs them in your own cloud.
 
-Q: Which AI agents does Pavii support?
-A: Pavii supports Claude, Claude Code, Codex, ChatGPT, Grok, OpenCode and custom agents. You can connect the subscriptions that you already have.
+Q: Where do the models run?
+A: In your own cloud. If you do not have one set up for models, we help you set it up.
 
-Q: Why use a blockchain for AI security?
-A: Nobody can secretly edit or delete logs and rules on a blockchain. Every agent action leaves a signed receipt. Auditors, billing teams and dispute teams can check that receipt.
+Q: Who secures the AI agents?
+A: AI agent security is a Buckleson service. Pavii is a Buckleson company.
 
 ---
 
@@ -195,43 +191,43 @@ A: Yes. With the Hyper Wallet SDKs, banks, fintechs and apps put the wallet, pay
 
 ---
 
-## H0X Pay (coming soon)
+## H0X Pay
 
 URL: https://buckleson.com/products/h0x-pay/
 
-H0X Pay is coming soon. With H0X Pay, you pay and get paid in crypto. The app puts a small part of every payment into tokenized assets, starting with gold. Every payment settles on Hyper 0X.
+We build H0X Pay. With it, you will pay and get paid in crypto. The app will put a small part of every payment into tokenized assets, starting with gold. Every payment will settle on Hyper 0X.
 
-- Investment plans: Set a plan one time, for example a small percentage of every payment. Your portfolio then grows each time you spend.
+- Investment plans: You will set a plan one time, for example a small percentage of every payment. Your portfolio will then grow each time you spend.
 
-- Tokenized assets: Start with tokenized gold. Index funds, tokenized stocks and bonds come next.
+- Tokenized assets: Tokenized gold will come first, then index funds, tokenized stocks and bonds.
 
-- Crypto payments: Pay and get paid with links, QR codes and invoices. Each payment settles on Hyper 0X.
+- Crypto payments: You will pay and get paid with links, QR codes and invoices. Each payment will settle on Hyper 0X.
 
-- Phase 1: Gold: Buy tokenized gold in small parts from everyday payments.
+- Phase 1: Gold: You will buy tokenized gold in small parts from everyday payments.
 
-- Phase 2: Tokenized assets: Add index funds, tokenized stocks and bonds, selected for each market.
+- Phase 2: Tokenized assets: The app will add index funds, tokenized stocks and bonds, selected for each market.
 
-- Phase 3: Payments: Make and receive crypto payments from the same app.
+- Phase 3: Payments: You will make and receive crypto payments from the same app.
 
 ---
 
-## HyperRun (coming soon)
+## HyperRun
 
 URL: https://buckleson.com/products/hyperrun/
 
-HyperRun is coming soon. It is a realistic first-person shooter. Players earn money when they play and win. Fans earn when they predict matches correctly. Fans can also sponsor good players. The game signs every result, and payouts settle on Hyper 0X.
+We build HyperRun, a realistic first-person shooter. Players will earn money when they play and win. Fans will earn when they predict matches correctly, and they will be able to sponsor good players. The game will sign every result, and payouts will settle on Hyper 0X.
 
-- Earn by playing: Players earn money when they play and when they win.
+- Earn by playing: Players will earn money when they play and when they win.
 
-- In-game predictions: Predict the results of matches and players. Earn when your prediction is correct.
+- In-game predictions: You will predict the results of matches and players, and earn when your prediction is correct.
 
-- Player sponsorship: Other players back good players through their predictions, and the good players get sponsorship.
+- Player sponsorship: Other players will back good players through their predictions, and the good players will get sponsorship.
 
-- Signed match results: The game signs every result before any payout. Nobody can change a result after the game signs it.
+- Signed match results: The game will sign every result before any payout. Nobody will be able to change a signed result.
 
-- Rewards contract: A smart contract on Hyper 0X settles the predictions and pays the winners.
+- Rewards contract: A smart contract on Hyper 0X will settle the predictions and pay the winners.
 
-- In-game wallet: Players and fans get a wallet that uses the Hyper Wallet SDK.
+- In-game wallet: Players and fans will get a wallet that uses the Hyper Wallet SDK.
 
 ---
 
@@ -248,8 +244,8 @@ A: Yes, that is our core service. We set up a private L2 on Hyper 0X with your o
 Q: How does Hyper 0X keep each customer's data private?
 A: Every customer runs on its own L2, so its transactions never mix with the transactions of others. Data stays encrypted in transit, in use, on the ledger and at rest. Only the parties to a record hold the keys to read it.
 
-Q: Will Pavii block the tool calls my agents need?
-A: No. Pavii stops only a call that breaks a rule. Examples are an injected instruction, personal data that leaves, an unknown package, an empty budget or a destination that is not allowed. Allowed calls go through, and every decision gets a receipt.
+Q: Will your security gateway block the tool calls my agents need?
+A: No. The gateway stops only a call that breaks a rule. Examples are an injected instruction, personal data that leaves, an unknown package, an empty budget or a destination that is not allowed. Allowed calls go through, and every decision gets a receipt.
 
 Q: Why is a blockchain more secure for my business?
 A: Nobody can secretly edit or delete records on Hyper 0X. Every connection is post-quantum-resistant. Compliance rules run before a transaction executes. So auditors and regulators get one record that they can check.
@@ -260,8 +256,8 @@ A: We work with AI and enterprise security teams, banks and fintechs, and asset 
 Q: How do we get started?
 A: Book a 30-minute call. We learn what you want to put on a blockchain. Then we propose a pilot on your own L2, with a clear scope and clear success measures.
 
-Q: When do H0X Pay and HyperRun launch?
-A: Both are coming soon. Book a call or contact us to join the early-access list.
+Q: What are H0X Pay and HyperRun?
+A: We build H0X Pay, to pay in crypto and invest a slice of each payment, and HyperRun, a shooter where players will earn by playing. Book a call to join the early-access list.
 
 ### Blockchain for business
 
@@ -343,7 +339,7 @@ Q: Can quantum computers break blockchains?
 A: They can break some parts. A large quantum computer can forge the digital signatures that protect wallets today. Hash functions are much stronger against it. Also, an attacker can record encrypted data today and decrypt it later. This risk is largest for private enterprise records.
 
 Q: Is Bitcoin quantum resistant?
-A: Not yet. Bitcoin signatures use elliptic-curve cryptography, and a large quantum computer can break it. The risk is highest for coins whose public keys are already visible on the chain. A move to post-quantum signatures needs an upgrade of the full network, and that is still under discussion.
+A: No. Bitcoin signatures use elliptic-curve cryptography, and a large quantum computer can break it. The risk is highest for coins whose public keys are already visible on the chain. A move to post-quantum signatures needs an upgrade of the full network, and that is still under discussion.
 
 Q: Is SHA-256 safe against quantum computers?
 A: Mostly, yes. The best known quantum attack on hash functions, Grover's algorithm, cuts the effective security in half. SHA-256 still keeps a very large margin. Signatures and key exchange are the parts to replace.
@@ -356,6 +352,302 @@ A: Two locks are safer than one. X25519 has resisted classical attacks for decad
 
 Q: Do we need post-quantum encryption now?
 A: Yes, if your data must stay secret for years. Attackers can record encrypted traffic today and decrypt it when quantum computers are ready. Add the years that your data must stay secret to the years that a migration takes. If that total is longer than the time until such computers exist, you are already late.
+
+---
+
+## How Do You Give an AI Agent a Wallet With Limits?
+
+URL: https://buckleson.com/blog/ai-agent-wallet-limits/
+
+Do not give an AI agent your main wallet or card. Give it a separate right to spend that has a highest amount, a time period and, where possible, a list of receivers. The limit must sit outside the model. You must be able to revoke it, and each payment must leave a receipt.
+
+We read the vendor documentation linked here on 26 December 2026. Products change, so check the source before you build.
+
+## Which ways can you use?
+
+| Way | Documented limits | Stop it by |
+|---|---|---|
+| Spend permission | Token, amount, period | Revoking it |
+| Safe allowance | Token, amount, reset time | Deleting it |
+| Wallet policy | Depends on provider | Changing the policy |
+| Virtual card | Amount, interval, merchant type, country | Setting it inactive |
+
+The first two are enforced on the chain. The wallet provider or the card issuer enforces the other two.
+
+## How do spend permissions work?
+
+A smart account is a wallet that runs as a contract, so it can follow rules. Coinbase documents [spend permissions](https://docs.cdp.coinbase.com/wallets/using-wallets/spend-permissions) for its smart accounts. The owner approves a spender, a token, an allowance and a time period. The spender can then spend inside those values until the owner [revokes the permission](https://github.com/coinbase/spend-permissions). It covers token spending, not any contract call.
+
+Session keys are a related idea: a temporary key with narrow rights. A wallet standard proposal for such requests, [ERC-7715](https://github.com/ethereum/ERCs/blob/master/ERCS/erc-7715.md), is still a draft.
+
+## How does a Safe account do it?
+
+A [Safe](https://docs.safe.global/advanced/smart-account-overview) account needs a set number of owners to approve a transaction. That is multi-signature. Its [allowance module](https://github.com/safe-global/safe-modules/blob/main/modules/allowances/README.md) lets the owners name a delegate, for example the key of an agent, with an amount for one token. The amount can reset after a number of minutes. The owners delete the allowance or remove the delegate to stop it.
+
+The module README describes no list of allowed receivers. If you need one, add another check.
+
+## How do wallet provider policies work?
+
+Some wallet APIs check a policy before they sign. [Coinbase's policy engine](https://docs.cdp.coinbase.com/wallets/security-and-policies/policy-engine/overview) has rules that accept or reject an operation by values such as destination and amount. Check the default: its documentation says that an operation is accepted when no policy has a rule for that operation.
+
+[Privy policies](https://docs.privy.io/controls/policies/overview) can set transfer limits, time-bound signers and lists of allowed receivers. There a request that matches no rule is denied. Here you trust the provider to enforce the rule.
+
+## How do virtual cards with limits work?
+
+A virtual card is a card number without plastic. [Stripe Issuing spending controls](https://docs.stripe.com/issuing/controls/spending-controls) set amounts for an interval and allow or block merchant types and countries. Stripe says that it adds up spending on a best-effort basis, with a possible delay of up to 30 seconds. Later tips or fees can also pass a limit. So keep some margin.
+
+Stripe also describes [real-time approval of each purchase](https://docs.stripe.com/issuing/agents), and setting a card to inactive stops it.
+
+## When do you ask a person?
+
+Set an amount above which the agent cannot act alone. A multi-signature account can require a second owner. A card programme can send each authorisation to your own check. Ask also for a new receiver and for any change to the limits.
+
+## Which receipts do you keep?
+
+A payment record shows that money moved. It does not show why. Keep your own entry for each payment:
+
+- The agent, the task and the person who owns it.
+- The rule that allowed or refused the payment.
+- The price quoted, the amount paid and the receiver.
+- The transaction or authorisation number.
+
+For records that another party must check, see [blockchain audit trails](../proof-of-execution-ai/).
+
+## What does Buckleson build?
+
+We build [wallet and exchange services](../../services/wallets-exchanges/) with maker-checker approvals (one person proposes and another approves) and rules checked on [Hyper 0X](../../products/hyper-0x/). We build [Hyper Wallet and its SDKs](../../products/hyper-wallet/). For agent traffic, we build a [security gateway](../../services/ai-agent-security/) with a budget step.
+
+## Where should you start?
+
+1. Make a separate account or card for one agent.
+2. Set the smallest amount that lets the task finish.
+3. Add an end date and a list of receivers where the tool allows it.
+4. Revoke the right once, as a test.
+5. Read the receipts each week.
+
+For the bigger picture, read [what agentic commerce is](../what-is-agentic-commerce/) and [how AI agents pay](../how-ai-agents-pay/). Book a call with a Buckleson engineer to plan the limits for your agents.
+
+---
+
+## Do AI Agents Need a Blockchain?
+
+URL: https://buckleson.com/blog/do-ai-agents-need-blockchain/
+
+Most AI agents do not need a blockchain. A signed, chained log is enough when one team runs the agents, keeps the log and is the only party that checks it. A blockchain helps when a partner, customer or auditor must check that record without trusting you.
+
+## What does blockchain for AI agents mean?
+
+An AI agent is an AI model that uses tools to act: it reads files, calls APIs and sends messages. A blockchain is a shared ledger that many computers keep and that you can only add to. NIST describes blockchains as [tamper evident and tamper resistant ledgers](https://csrc.nist.gov/pubs/ir/8202/final) kept without a central repository.
+
+For agents, a blockchain can do two jobs:
+
+1. **Keep evidence.** It stores a fingerprint (a hash) of the agent action log. A later edit of the log no longer matches the fingerprint.
+2. **Hold rules.** A smart contract (a program on the chain) can decide whether an action is allowed, for example where an agent can send data.
+
+It does not make a model more accurate, and it does not check whether what was recorded is true.
+
+## What else can a chain hold for agents?
+
+- **Identity.** Each agent gets a key pair, and the chain shows its owner and status. See [AI agent identity](../ai-agent-identity/).
+- **Access rules.** A contract can hold who can read shared agent memory. A change to a rule then leaves a record.
+- **Proof without data.** A zero-knowledge proof shows that a statement is true and hides the data behind it. It is a method, not a filter for personal data.
+
+## When is a log enough?
+
+A log is enough when all of these are true:
+
+- One organisation runs the agents and is the only reader of the log.
+- The agent cannot write to the log store or reach the signing key.
+- You trust the administrators of the log servers.
+- Nobody outside will ask you to prove that the log is complete.
+
+In a hash chain, each entry holds the fingerprint of the entry before it, so a single edited entry shows. If your case matches the list, build that and stop there. Store a second copy under separate access rules.
+
+## When do you need more than a log?
+
+A hash chain shows that a log is consistent with itself. It does not show that it is the only version. Whoever holds the storage and the signing key can rewrite the chain, cut off the newest entries or show two parties two different logs. To catch that, a copy of the latest fingerprint has to live where the operator cannot change it.
+
+| Where the copy lives | Who you have to trust | Fits |
+|---|---|---|
+| Write-once storage | The storage provider and its administrators | Internal retention rules |
+| A [time-stamping service](https://www.rfc-editor.org/rfc/rfc3161.html) | One authority that signs the time | Parties that accept the same authority |
+| A public append-only log, as in [Certificate Transparency](https://www.rfc-editor.org/rfc/rfc9162.html) | The log operator, checked by monitors | Records that may be public |
+| A blockchain | No single participant | Several companies that do not want one of them to hold the record |
+
+A blockchain is one anchor among several. Choose it when the parties do not agree on one trusted operator, or when the rules themselves must be shared between them.
+
+## How do you set it up?
+
+1. Send every agent tool call through one checkpoint that the agent cannot bypass.
+2. Let the checkpoint, not the agent, write and sign the record of each call.
+3. Chain the records, and keep prompts and outputs in your own storage.
+4. Decide who has to verify. If only your team does, you are done.
+5. If others do, publish the latest fingerprint to the chain at a fixed interval.
+6. Test it: edit, shorten and fork a copy of the log, and confirm that the check fails.
+
+## What does a ledger not protect against?
+
+It does not stop an attack on the model, and it cannot record an action that goes around the checkpoint. Every agent needs least privilege and human approval for risky actions. The [OWASP AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) lists these controls. Start with those. See [how to secure AI agents](../how-to-secure-ai-agents/).
+
+For agents on your own computer, you need no chain to begin: read [which limits to set before a coding agent runs commands](https://app.hyper0x.org/docs/safer-agents/).
+
+## Where does Buckleson fit?
+
+We build [AI agent security for companies](../../services/ai-agent-security/): gates on each agent call, rules in a contract and chained receipts on [Hyper 0X](../../products/hyper-0x/). For the record itself, read [blockchain audit trails](../proof-of-execution-ai/).
+
+---
+
+## Post-Quantum Migration for AI Agent Systems
+
+URL: https://buckleson.com/blog/post-quantum-migration-ai-agents/
+
+To migrate an AI agent system, first list every place where it uses public-key cryptography. Protect the data that must stay private longest. Then replace key exchange and signatures in tested steps. Most of the work is in connections, agent identities and signed records, not in the model.
+
+## Why start before there is a quantum computer?
+
+An attacker can record encrypted traffic now and decrypt it later, when a large enough quantum computer exists. NIST calls this threat [harvest now, decrypt later](https://csrc.nist.gov/pubs/ir/8547/final). Agent systems often carry customer records, source code and credentials, and some of these stay sensitive for years.
+
+## What are the official dates?
+
+- **NIST**, in [IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) (October 2026), will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow it in its standards after 2035. Some high-value and high-impact federal systems have earlier deadlines.
+- **The UK NCSC** sets [three milestones](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines): finish discovery and a first plan by 2028, the highest-priority migration by 2031 and the whole migration by 2035.
+
+Your sector or contracts can set their own dates.
+
+## Where does an agent system use public-key cryptography?
+
+| Place | What it uses | What to move to |
+|---|---|---|
+| Calls to model providers, tools and MCP servers | TLS key exchange | Hybrid key exchange with ML-KEM |
+| Agent identity and access tokens | Digital signatures | ML-DSA or SLH-DSA, when your identity system supports them |
+| Signed packages, models and updates | Code signing | Post-quantum or hybrid signatures from the publisher |
+| Signed action logs and receipts | Signatures and hash chains | New signing algorithm, with a way to keep old records verifiable |
+| Stored data keys | Public-key key wrapping | ML-KEM |
+| Ledger or wallet keys | Elliptic-curve signatures | The upgrade path of that network |
+
+## How do you migrate, step by step?
+
+1. **Inventory.** For each row above, note the algorithm, the library or provider and who can change it.
+2. **Rank by data life.** Put first what must stay private or provable for the longest time.
+3. **Make algorithms replaceable.** Keep the algorithm name with each key and signature, so that you can change it without a redesign.
+4. **Turn on hybrid key exchange** where both ends support it. It combines a classical and a post-quantum method. [OpenSSL 3.5](https://openssl-library.org/post/2025-04-08-openssl-35-final-release/) added ML-KEM, ML-DSA and SLH-DSA.
+5. **Plan signatures.** Signatures and certificates depend on your identity provider and publishers. Ask them for dates.
+6. **Test size and speed.** Post-quantum keys and signatures are larger. Check message limits, token headers and log storage.
+7. **Verify and repeat.** Confirm which algorithm each connection really negotiated.
+
+## What does post-quantum cryptography not solve?
+
+It does not stop prompt injection, stolen credentials or an agent with too much access. Those need their own controls: see [how to secure AI agents](../how-to-secure-ai-agents/).
+
+## Where does Buckleson fit?
+
+[Hyper 0X](../../products/hyper-0x/) uses a hybrid X25519 and ML-KEM-768 key exchange on every connection. It is post-quantum-resistant under known attacks, which is not the same as immune. Read [what makes a blockchain post-quantum-resistant](../post-quantum-resistant-blockchain/). For help with an inventory of your agents, see [AI agent security for companies](../../services/ai-agent-security/).
+
+---
+
+## Can Blockchain Verify AI-Generated Content?
+
+URL: https://buckleson.com/blog/verify-ai-generated-content-blockchain/
+
+A blockchain can help verify content, but it cannot tell whether AI made it. It can show that a file has the same fingerprint as one that a certain key registered at a certain time. Who held that key, and whether the content is true, need other evidence.
+
+## What can a blockchain show about a file?
+
+A hash is a short fingerprint of a file. If one byte changes, the hash changes. When a publisher records the hash on a shared ledger at the moment of publication, anyone can later hash their copy and compare.
+
+A match shows three things: the file is unchanged, the record existed by that time and the holder of a certain key made it. It does not show that this key holder created the content, and someone else can register a copied file.
+
+## How do Content Credentials work?
+
+The [C2PA standard](https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html), known as Content Credentials, attaches signed information to a file. It says where the file came from and how it was edited. It can include the use of AI tools. Its authors state that it does not judge whether that information is true. It checks the format, tampering and the signer.
+
+Metadata can be stripped from a file, often by ordinary sharing. NIST reviews provenance records, watermarks and detection tools in [AI 100-4](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf) and finds that each has important limits. None is a complete answer.
+
+## How do you verify a piece of content?
+
+1. **Read the credentials.** Check for a C2PA manifest and whether its signer is one you trust.
+2. **Compare the fingerprint.** Hash your copy and compare it with the hash that the source published.
+3. **Check the record.** If the source anchors hashes on a ledger, confirm the key and the time.
+4. **Look for a watermark** with the tool of the AI provider, if it offers one.
+5. **Ask the source.** A missing record proves nothing on its own: most genuine files have none.
+
+## When do you not need a blockchain?
+
+If people already trust the publisher and get the file from its own site, a signature is enough. A ledger adds value when several organisations share one record, or when the record must outlive the service of one of them. The same reasoning applies to [agent logs](../do-ai-agents-need-blockchain/).
+
+## What does the law ask for?
+
+In the EU, see [Article 50 of the AI Act](https://artificialintelligenceact.eu/article/50/). It asks providers of generative AI to mark output in a machine-readable form, so that software can detect it. It does not ask for a blockchain. Get legal advice on whether and when it applies to you.
+
+## Where does Buckleson fit?
+
+We build records on [Hyper 0X](../../products/hyper-0x/): fingerprints and signatures on the chain, files in your own storage. For records of what an AI system did, not only what it produced, read [blockchain audit trails](../proof-of-execution-ai/).
+
+---
+
+## What Is Agentic Commerce and What Does Blockchain Add?
+
+URL: https://buckleson.com/blog/what-is-agentic-commerce/
+
+Agentic commerce is buying where an AI agent (an AI model that uses tools to act) does the steps for you. It can find a product, choose a seller and pay, inside limits that you set. A blockchain can add three things: payment inside a web request, limits that the account enforces and a shared record. Many purchases need none of them.
+
+We last checked the protocol and product facts on this page on 26 December 2026.
+
+## How does an agent buy something?
+
+1. A person or company gives the agent a task and limits.
+2. The agent finds products or services and compares them.
+3. The seller states a price.
+4. The agent asks its wallet or card to pay.
+5. A check outside the model accepts or refuses the payment.
+6. The seller delivers, and both sides keep a receipt.
+
+Several protocols cover parts of this path. Our page on [how AI agents pay](../how-ai-agents-pay/) compares x402, AP2, ACP and the card network programmes.
+
+## What does a blockchain add?
+
+| Addition | What it means | Example |
+|---|---|---|
+| Payment in a request | An agent pays for one call without an account at the seller | [x402](https://github.com/x402-foundation/x402) |
+| Limits in the account | The chain refuses a spend above the limit | [Spend permissions](https://docs.cdp.coinbase.com/wallets/using-wallets/spend-permissions) |
+| A shared record | Buyer and seller check the same payment record | The transaction on the chain |
+
+A limit on a chain works even when the agent is misled, because the model cannot change it with words. Read [how to give an agent a wallet with limits](../ai-agent-wallet-limits/) for the documented ways to do this.
+
+## What does a blockchain not add?
+
+- It does not check that the agent chose the right product.
+- It does not prove that the goods arrived or work.
+- It has no card chargeback. A refund needs the seller to send money back.
+- It does not stop [prompt injection](../what-is-prompt-injection/). It can only limit what a misled agent can spend.
+
+## When is a normal payment enough?
+
+Use your usual checkout, invoice or card when one of these is true:
+
+- A person sees the price and confirms each purchase.
+- The same amount goes to the same seller on a schedule.
+- A service bills your company by plan or invoice.
+- The agent only prepares the basket.
+
+In these cases the payment methods you have already give limits and a way to dispute. Add a new rail only when the agent decides by itself what to pay and when.
+
+## Where do risks appear?
+
+A loop can pay many times. A false seller can ask for money. Hidden text can order a payment. So set limits outside the model, require approval for large amounts and keep a receipt for each decision.
+
+## What does Buckleson build for this?
+
+We build a [security gateway for AI agents](../../services/ai-agent-security/) that checks each tool call, with a budget step and rules for outgoing actions on [Hyper 0X](../../products/hyper-0x/). We build [Hyper Wallet and its SDKs](../../products/hyper-wallet/) for companies that put wallets in their own apps. We build [H0X Pay](../../products/h0x-pay/) to pay and get paid in crypto. In each case you set the limits.
+
+## Where should you start?
+
+1. Pick one purchase that an agent repeats often and that costs little when wrong.
+2. Write the limits: sellers, amount per payment, amount per day and end date.
+3. Check whether your current payment method already enforces them.
+4. If it does not, compare the options in our [wallet limits guide](../ai-agent-wallet-limits/).
+
+To accept such payments as a seller, read about [blockchain payments for merchants](../blockchain-payments-for-merchants/). Book a call with a Buckleson engineer to plan your first case.
 
 ---
 
@@ -441,11 +733,11 @@ Our [blockchain vs database](../blockchain-vs-database/) guide has the full deci
 
 [Per-party encryption](../blockchain-data-encryption-four-layers/) keeps each record readable only by its parties. Hash commitments on the ledger let an auditor confirm that a record did not change. Compliance as code checks limits, KYC and maker-checker approvals before a transaction executes. The invoice check above can be one of these rules, so a second loan fails before it executes.
 
-[Pavii](../../products/pavii/), our security gateway for AI agents, checks every agent call at six gates and anchors its hash-chained receipts on Hyper 0X. Our [custom blockchain](../../services/custom-blockchains/) and [asset tokenization](../../services/asset-tokenization/) services build these systems with you.
+[Our security gateway for AI agents](../../services/ai-agent-security/) checks every agent call at six gates and anchors its hash-chained receipts on Hyper 0X. Our [custom blockchain](../../services/custom-blockchains/) and [asset tokenization](../../services/asset-tokenization/) services build these systems with you.
 
 Buckleson started with a crypto wallet, [Hyper Wallet](../../products/hyper-wallet/), and then built Hyper 0X. Its design comes from microservices, small services that each do one job. Each application or policy gets its own L2, with final settlement and audit on the L1. In our view, blockchain is the most underrated technology in business.
 
-For AI security in detail, read [how blockchain secures AI agents](https://www.pavii.tech/blog/blockchain-for-ai-security/) on the Pavii blog.
+For AI agents, read [whether your agents need a blockchain at all](../do-ai-agents-need-blockchain/).
 
 ## Where should you start?
 
@@ -642,6 +934,99 @@ Bridges connect each L2 to EVM chains, Solana and Sui when your rules allow it. 
 5. Test the rules on a pilot L2 with real cases, both allowed and blocked.
 
 Book a call with a Buckleson engineer to turn your compliance rules into code on Hyper 0X.
+
+---
+
+## How Do AI Agents Pay? x402, AP2, ACP and Card Networks
+
+URL: https://buckleson.com/blog/how-ai-agents-pay/
+
+AI agents (AI models that use tools to act) pay in four main ways. x402 pays for one web request. AP2 proves what a user approved. ACP runs a checkout between an agent and a shop. Card networks give agents their own controlled use of a card.
+
+We last checked the protocol facts on this page on 26 December 2026. These protocols change quickly, so read the linked source before you build.
+
+## How do the four options compare?
+
+| Option | What it does |
+|---|---|
+| [x402](https://github.com/x402-foundation/x402) | Payment inside an HTTP request |
+| [AP2](https://ap2-protocol.org/ap2/specification/) | Signed proof of what the user approved |
+| [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) | Checkout between buyer, agent and business |
+| [Visa](https://developer.visa.com/capabilities/visa-intelligent-commerce) | Agent payments with tokenized cards |
+| [Mastercard](https://developer.mastercard.com/mastercard-checkout-solutions/documentation/use-cases/index.md) | Agents that help consumers buy |
+
+## How does x402 work?
+
+x402 uses the status code 402 Payment Required, which [RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html) reserves for future use.
+
+1. The agent sends a normal request to an API.
+2. The server answers with 402 and the payments that it accepts.
+3. The agent selects one and signs a payment.
+4. The agent sends the request again, with the payment in a header.
+5. The server checks and settles the payment, or asks a [facilitator](https://docs.x402.org/core-concepts/facilitator) (a helper server) to do it.
+6. The server returns the data and a payment response.
+
+The project describes x402 as open to crypto and card or bank networks. It puts payments on a blockchain first. Its schemes include an exact amount and an amount up to a maximum. So an agent can pay for one lookup without an account at the seller.
+
+## What does AP2 add?
+
+The Agent Payments Protocol (AP2) secures payments that an agent makes. It uses mandates, which are signed statements of what the user approved. The checkout mandate shows the shop what the agent can buy. The payment mandate covers the payment for that checkout.
+
+AP2 has two modes. In one, the user is present and approves. In the other, the agent acts alone inside limits that the user signed before. AP2 does not define the shop catalogue or the checkout itself. It works inside a commerce protocol, and its [samples](https://github.com/google-agentic-commerce/AP2) include card and x402 payments.
+
+## What does ACP add?
+
+The Agentic Commerce Protocol (ACP) connects buyers, their agents and businesses to complete a purchase. OpenAI and Stripe maintain it, and it is in beta. The business keeps its own payment provider and remains the system of record for the order.
+
+Its payment token has an allowance. The allowance sets one use, a highest amount, a currency, one merchant, one checkout and an expiry time. Read the [delegate payment specification](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/tree/main/spec) for the exact fields.
+
+## What do the card networks offer?
+
+Visa Intelligent Commerce gives agent providers tokenized card credentials, instructions that the consumer approved and checks on the agent. A token stands in for the card number. Production access needs approval from Visa. Visa also publishes the [Trusted Agent Protocol](https://github.com/visa/trusted-agent-protocol), with which an agent signs its requests to a shop.
+
+Mastercard Agent Pay lets AI agents help consumers find and buy products. The agent can assist the consumer or act alone.
+
+## When is a normal payment enough?
+
+Often it is. Use your normal checkout, invoice or subscription in these cases:
+
+- A person reads the price and clicks to pay.
+- The amount and the seller are the same each month.
+- An API bills your company by plan or by invoice.
+- The agent only prepares a basket, and a person pays.
+
+An agent payment protocol helps when the agent decides by itself what to pay, to whom and when.
+
+## Which limits keep agent payments safe?
+
+A prompt can tell an agent to be careful, but it cannot stop a payment. Put the limits outside the model.
+
+| Risk | Limit to set |
+|---|---|
+| A loop pays again and again | A budget for each agent, task and day |
+| A fake seller asks for money | A list of approved sellers and addresses |
+| Hidden text orders a payment | Pay only for tasks that a person started |
+| The price changes | A highest price for each call |
+| A large payment | Approval from a person above your limit |
+| No record of who paid | A signed receipt for each payment |
+
+Hidden text that steers an agent is [prompt injection](../what-is-prompt-injection/). Loops are part of [denial of wallet](../denial-of-wallet-ai/).
+
+Our [security gateway for AI agents](../../services/ai-agent-security/) checks a payment as it checks each tool call. Its budget gate stops spend at the limit. Its egress contract (rules for outgoing actions) on [Hyper 0X](../../products/hyper-0x/) decides which addresses an agent can pay. The gateway covers only the traffic that passes through it.
+
+## Who answers for a wrong payment?
+
+The terms of the payment method and the law in your country decide this. Keep proof that the agent stayed inside its limits. Record the agent, the approval, the quoted price, the paid amount and the time. A signed, chained [audit trail](../proof-of-execution-ai/) shows a later change to these records.
+
+## Where should you start?
+
+1. List every place where an agent can spend money today.
+2. Set the sellers, the highest amounts and an end date for each agent.
+3. Choose the protocol that your sellers accept.
+4. Require approval from a person above your chosen limit.
+5. Check the receipts each week.
+
+For the wider topic, read [what agentic commerce is](../what-is-agentic-commerce/) and [how to give an agent a wallet with limits](../ai-agent-wallet-limits/). For shop payments, read about [blockchain payments for merchants](../blockchain-payments-for-merchants/). Book a call with a Buckleson engineer to plan safe payments for your agents.
 
 ---
 
@@ -1004,20 +1389,20 @@ Three carried real risk. A support automation sent customer names to a public AI
 
 The team gave the coding agent its own scoped credentials. It moved support to an approved assistant behind a gateway that removes personal data first. It retired the finance script and blocked direct traffic to AI services. A month later, a second search found four new tools for the inventory.
 
-## How does Pavii bring shadow agents under one gateway?
+## How does our security gateway bring shadow agents into one place?
 
-Discovery tells you which agents exist. [Pavii](../../products/pavii/), the Buckleson security gateway for AI agents, gives them one place to connect. Every call through the gateway passes six gates: injection, privacy, supply chain, budget, egress and output.
+Discovery tells you which agents exist. [The security gateway that Buckleson builds for companies](../../services/ai-agent-security/) gives them one place to connect. Every call through the gateway passes six gates: injection, privacy, supply chain, budget, egress and output.
 
 - **Privacy gate.** It removes personal data and secrets before a model can see them.
 - **Supply chain gate.** Every new package or MCP server must pass an allow-list, a pinned hash or a sandbox test.
 - **Egress contract.** A smart contract on Hyper 0X, the Buckleson blockchain, decides what each agent can send and do.
 - **Budget gate.** Budgets keep token use under control.
 - **Kill switch.** An agent that breaks rules moves from observed, to restricted, to stopped. A person can stop any agent at any time. Our [AI agent kill switch](../ai-agent-kill-switch/) post explains each step.
-- **Receipts.** Pavii chains each receipt to the one before it and anchors the chain on Hyper 0X. If someone deletes an entry, the gap shows.
+- **Receipts.** The gateway chains each receipt to the one before it and anchors the chain on Hyper 0X. If someone deletes an entry, the gap shows.
 
 [Proof of execution](../proof-of-execution-ai/) explains how a receipt chain works. Our [AI-agent security](../../services/ai-agent-security/) team starts with a risk review of your agents, their tools and their access.
 
-When agents share company knowledge, read [how to stop an AI agent from reading above its access](https://www.pavii.tech/blog/stop-ai-agent-privilege-escalation/).
+To give each agent its own access rules, read [how AI agent identity works](../ai-agent-identity/).
 
 ## Where should you start?
 
@@ -1113,7 +1498,7 @@ A signature proves who reported a result and that nobody changed it afterwards. 
 
 ## How will HyperRun use signed results?
 
-[HyperRun](../../products/hyperrun/) is coming soon from Buckleson. It is a realistic first-person shooter where players will earn when they play and win. Fans will predict matches and players, and they will earn when their prediction is correct. Fans will also back good players, and those players will get sponsorship.
+We build [HyperRun](../../products/hyperrun/), a realistic first-person shooter where players will earn when they play and win. Fans will predict matches and players, and they will earn when their prediction is correct. Fans will also back good players, and those players will get sponsorship.
 
 HyperRun will sign every match result before any payout. Nobody will be able to change a result after the game signs it. A rewards contract on Hyper 0X, the Buckleson blockchain, will settle the predictions and pay the winners. Players and fans will get an in-game wallet that uses the Hyper Wallet SDK. Read about [web3 gaming wallets](../web3-gaming-wallets/) to see how embedded wallets work without seed phrases.
 
@@ -1126,7 +1511,7 @@ HyperRun will sign every match result before any payout. Nobody will be able to 
 5. Let a smart contract check the signature before any payout.
 6. Keep anti-cheat tools and integrity monitoring for cheats during play.
 
-HyperRun is coming soon with signed results and on-chain payouts built in. Book a call with a Buckleson engineer to plan signed results for your own game.
+We build HyperRun with signed results and on-chain payouts built in. Book a call with a Buckleson engineer to plan signed results for your own game.
 
 ---
 
@@ -1210,17 +1595,15 @@ Put the controls between the agent and your systems. There, they apply to every 
 4. **Clean the output.** Remove secrets and scripts from each answer before it reaches the user.
 5. **Record every decision.** Keep tamper-evident logs, so an investigation can show what the agent read, said and did.
 
-This is how [Pavii](../../products/pavii/), the Buckleson security gateway for AI agents, works. Every agent connects through one gateway, and every call passes six gates: injection, privacy, supply chain, budget, egress and output. The privacy gate removes personal data and secrets before a model can see them. The output gate removes scripts and secrets from agent output before delivery. An egress smart contract on Hyper 0X, the Buckleson blockchain, decides what an agent can send and do.
+This is how [the security gateway that Buckleson builds for companies](../../services/ai-agent-security/) works. Every agent connects through one gateway, and every call passes six gates: injection, privacy, supply chain, budget, egress and output. The privacy gate removes personal data and secrets before a model can see them. The output gate removes scripts and secrets from agent output before delivery. An egress smart contract on Hyper 0X, the Buckleson blockchain, decides what an agent can send and do.
 
-Pavii also chains each receipt to the one before it and anchors the chain on Hyper 0X. If someone deletes an entry, the gap shows. Pair Pavii with a secrets manager, so keys never enter a prompt at all. For the full list of agent risks, read [How to Secure AI Agents](../how-to-secure-ai-agents/).
+The gateway also chains each receipt to the one before it and anchors the chain on Hyper 0X. If someone deletes an entry, the gap shows. Pair the gateway with a secrets manager, so keys never enter a prompt at all. For the full list of agent risks, read [How to Secure AI Agents](../how-to-secure-ai-agents/).
 
 ## What does this look like at a lender?
 
 Picture a consumer lender with a support assistant. Its first system prompt held an API key for the payments service. The prompt also said: "Waive late fees up to $50 without review." A curious user asked the assistant to translate its first message into Spanish. The reply showed the key and the waiver rule. Within a week, other users asked for $49 waivers.
 
 The team rebuilt the assistant in three steps. First, the prompt now holds only tone, task steps and public product facts. Second, a payments service keeps the key and makes the calls. Third, a policy check outside the model approves each waiver and leaves a receipt. Users can still extract the prompt, but it tells them nothing that they can use.
-
-To keep rules in force when the context fills up, read [how agents keep rules after the context window fills](https://www.pavii.tech/blog/ai-agent-rules-context-window/).
 
 ## Where should you start?
 
@@ -1231,7 +1614,7 @@ To keep rules in force when the context fills up, read [how agents keep rules af
 5. Remove full prompts from logs, error messages and shared conversations.
 6. Send all agent traffic through one gateway that checks inputs, tool calls and output.
 
-Pavii puts six gates and tamper-evident receipts in front of every agent. Book a call with a Buckleson engineer to test your prompts and find out what leaks.
+The gateway puts six gates and tamper-evident receipts in front of every agent. Book a call with a Buckleson engineer to test your prompts and find out what leaks.
 
 ---
 
@@ -1403,7 +1786,7 @@ On [Hyper 0X](../../products/hyper-0x/), the Buckleson blockchain, a bank can ru
 
 Per-party encryption keeps balances and payments private to the parties. Each transfer is final in one pass, with no reorgs (rewrites of recent blocks). Every L2 settles on the same Hyper 0X L1. So banks on separate L2s settle to one shared record, and each bank keeps its client data private. Bridges connect each L2 to EVM chains, Solana and Sui. Clients can then reach stablecoins on public chains when the rules of the bank allow it.
 
-Our [custom blockchain services](../../services/custom-blockchains/) set up the L2, the rules and the bridges with your team. [H0X Pay](../../products/h0x-pay/) is coming soon from Buckleson. It will let users pay and get paid in crypto, and every payment will settle on Hyper 0X.
+Our [custom blockchain services](../../services/custom-blockchains/) set up the L2, the rules and the bridges with your team. We build [H0X Pay](../../products/h0x-pay/). It will let users pay and get paid in crypto, and every payment will settle on Hyper 0X.
 
 ## Where should you start?
 
@@ -1504,7 +1887,7 @@ These designs remove copies, but four hard problems remain:
 
 Read [blockchain data encryption: the four layers](../blockchain-data-encryption-four-layers/) for the details. Our [custom blockchain team](../../services/custom-blockchains/) builds the L2, the rules and the record of checks with you.
 
-For the same idea applied to AI models, read [how an AI company can learn from your data without seeing it](https://www.pavii.tech/blog/ai-learn-without-personal-data/).
+For AI models, see [the products Pavii builds to run in your own cloud](https://www.pavii.tech/products/).
 
 ## Where should you start?
 
@@ -1592,7 +1975,7 @@ At launch, the economy had a fixed prize pool, a sink for each faucet and rules 
 
 ## How will HyperRun use Hyper 0X for payouts?
 
-[HyperRun](../../products/hyperrun/) is coming soon from Buckleson. It is a realistic first-person shooter. Players will earn when they play and win. Fans will earn when they predict matches correctly. Fans will also back good players through their predictions, and those players will get sponsorship.
+We build [HyperRun](../../products/hyperrun/), a realistic first-person shooter. Players will earn when they play and win. Fans will earn when they predict matches correctly. Fans will also back good players through their predictions, and those players will get sponsorship.
 
 The game will sign every result before any payout, so nobody will be able to change a result after the game signs it. A rewards contract on [Hyper 0X](../../products/hyper-0x/), the Buckleson blockchain, will settle the predictions and pay the winners. Hyper 0X is final in one pass, with no reorgs, so each HyperRun payout will be final once it settles. Players and fans will get an in-game wallet that uses the Hyper Wallet SDK.
 
@@ -1791,15 +2174,15 @@ The mismatch blocks the restore plan, and an alert goes to the operations team. 
 
 Chained receipts also stop an agent from covering its tracks. If an entry disappears, the chain shows the gap. [Proof of execution for AI](../proof-of-execution-ai/) explains how a receipt chain works.
 
-## What part does Pavii play?
+## What part does a security gateway play?
 
-Be clear about what a security gateway can do here. [Pavii](../../products/pavii/), our security gateway for AI agents, does not fact-check what a model says. It does not detect hallucinations either. The check against your source systems belongs in your own workflow. Pavii limits the damage when a wrong claim gets through, in three ways:
+Be clear about what a security gateway can do here. [Our security gateway for AI agents](../../services/ai-agent-security/) does not fact-check what a model says. It does not detect hallucinations either. The check against your source systems belongs in your own workflow. The gateway limits the damage when a wrong claim gets through, in three ways:
 
-- **Receipts.** Pavii gives every decision a signed receipt and anchors the receipt chain on Hyper 0X. Nobody can quietly edit that record later.
+- **Receipts.** The gateway gives every decision a signed receipt and anchors the receipt chain on Hyper 0X. Nobody can quietly edit that record later.
 - **Gates.** The supply chain gate treats an invented package like any other new part. Every new package or MCP server must pass an allow-list, a pinned hash or a sandbox test. A pinned hash is the fixed digital fingerprint of an approved version.
 - **Egress contract.** A smart contract (a program on a blockchain) on Hyper 0X decides what an agent can send and do. A confident but false claim cannot widen those rules.
 
-Pair Pavii with the claim checks in your own code. Pavii controls what the agent can do. Your checks decide whether the claim of the agent is true.
+Pair the gateway with the claim checks in your own code. The gateway controls what the agent can do. Your checks decide whether the claim of the agent is true.
 
 ## Where should you start?
 
@@ -1832,7 +2215,7 @@ A good agent identity has four parts:
 
 ## Why do shared service accounts fail?
 
-A shared service account gives an agent the rights of the account, not the rights of the person who asked. Security teams call this the "confused deputy" problem. A trusted helper uses its own power for someone who has no right to that power.
+A shared service account gives an agent the rights of the account, not the rights of the person who asked. Security teams call this the ["confused deputy"](https://cwe.mitre.org/data/definitions/441.html) problem. A trusted helper uses its own power for someone who has no right to that power.
 
 Take an invented example. A reporting agent connects to the data warehouse with a shared admin account. An intern with no access to HR data asks it to "compare pay across the leadership team". The agent runs the query with its own rights and returns every salary. No control failed, because every system followed its rules.
 
@@ -1871,11 +2254,25 @@ The diagram below follows one request through a delegation chain, from a person 
 
 At the end, **the data warehouse answers**. The call runs with the smallest rights, and the receipt shows which agent signed it.
 
+## Can an agent leak data through shared memory?
+
+Yes. A shared index or knowledge graph (facts and the links between them) can give a user data that the user cannot open. Check the access of the user at the time of each request, not only when you build the index.
+
+| Leak point | What goes wrong | Fix |
+|---|---|---|
+| Intake | Restricted files enter with no labels | Label each item with its source rules |
+| Search | Results include text that the user cannot open | Check access for each result |
+| Graph links | A link shows that a secret project exists | Hide items, links and names together |
+| Summaries | A summary mixes public and restricted facts | Give it the strictest source label |
+| Memory | A private chat enters shared memory | Keep personal memory separate |
+
+When two people share one agent channel, use the smaller set of rights. A manager and a new employee both read the answer, so the answer can hold only what both can see.
+
 ## How do you keep secrets out of the model?
 
 Assume that a user can make the model reveal anything that the model can read. So keys and tokens never belong in a prompt, a system prompt or agent memory. Store them in a secret manager (a vault that gives secrets to your code, not to the model). Your own code gets the secret and makes the call. The model only asks for the action.
 
-[Pavii](../../products/pavii/) adds a second line of defence. Its privacy gate removes personal data and secrets before a model sees them. Its output gate removes them from what comes back. Our guide on how to [stop AI data leaks](../stop-llm-data-leaks-pii-redaction/) explains these gates.
+[Our security gateway](../../services/ai-agent-security/) adds a second line of defence. Its privacy gate removes personal data and secrets before a model sees them. Its output gate removes them from what comes back. Our guide on how to [stop AI data leaks](../stop-llm-data-leaks-pii-redaction/) explains these gates.
 
 ## How do you stop an agent fast?
 
@@ -1901,16 +2298,16 @@ The record gives four benefits:
 
 The limit: a blockchain does not decide which rights an agent needs. It records who the agent is and whether it can act. The rights check still runs in a gateway and in your own systems.
 
-## How does Pavii tie each agent to its rules?
+## How does our security gateway tie each agent to its rules?
 
-Pavii, our security gateway for AI agents, adds control where agents act.
+Our security gateway for AI agents adds control where agents act.
 
-- **One gateway for every agent.** Claude, Claude Code, Codex, ChatGPT, Grok, OpenCode and custom agents send every call through one entry point. So Pavii knows which agent made each call.
+- **One gateway for every agent.** Claude, Claude Code, Codex, ChatGPT, Grok, OpenCode and custom agents send every call through one entry point. So the gateway knows which agent made each call.
 - **Egress contract on Hyper 0X.** A smart contract (a program on a blockchain) checks each action against the rules for that agent. Nobody can quietly change those rules, not even a hijacked agent.
 - **Kill switch.** An agent that breaks rules moves from observed, to restricted, to stopped. A person can stop any agent at any time.
 - **Receipts.** Every decision gets a signed receipt on Hyper 0X, chained to the one before it. [Proof of execution](../proof-of-execution-ai/) explains how they work.
 
-Pavii does not issue, rotate or store credentials. Keep your identity provider and your secret manager for that work. Pavii also covers only the traffic that passes through its gateway.
+The gateway does not issue, rotate or store credentials. Keep your identity provider and your secret manager for that work. The gateway also covers only the traffic that passes through it.
 
 ## Where should you start?
 
@@ -2002,18 +2399,18 @@ A tamper-evident record keeps agents honest because it shows every change and ev
 
 In a hash chain, each log entry holds a fingerprint (a hash) of the entry before it. A copy of the latest fingerprint sits on a blockchain, outside the reach of the agent. When the agent deletes entries, the chain no longer matches that copy. The check shows exactly which entries are missing. [Proof of execution](../proof-of-execution-ai/) explains this receipt chain in more detail.
 
-## How does Pavii contain a rogue agent?
+## How does our security gateway contain a rogue agent?
 
-[Pavii](../../products/pavii/) is our security gateway for AI agents. Claude, Claude Code, Codex, ChatGPT, Grok, OpenCode and custom agents send every prompt and tool call through it. So its kill switch sits outside the agent by design.
+We build a [security gateway for AI agents](../../services/ai-agent-security/) for companies. Claude, Claude Code, Codex, ChatGPT, Grok, OpenCode and custom agents send every prompt and tool call through it. So its kill switch sits outside the agent by design.
 
 - **Kill switch.** An agent that breaks rules moves from observed, to restricted, to stopped. A person can stop any agent at any time.
 - **Egress contract.** A smart contract (a program on a blockchain) on Hyper 0X decides what each agent can send and do.
 - **Budget gate.** Budgets stop runaway tool use, for example a loop that retries the same delete.
-- **Hash-chained receipts.** Pavii chains each log entry to the one before it and anchors the chain on Hyper 0X. If someone deletes an entry, you see exactly what is missing.
+- **Hash-chained receipts.** The gateway chains each log entry to the one before it and anchors the chain on Hyper 0X. If someone deletes an entry, you see exactly what is missing.
 
-Know the limits. Pavii controls the traffic that passes through its gateway, not the paths around it. The gateway stops the agent, and the chain keeps the record. Pavii does not issue or rotate credentials. Pair it with your identity provider (the system that issues logins) and your secret manager (the vault for keys).
+Know the limits. The gateway controls the traffic that passes through it, not the paths around it. The gateway stops the agent, and the chain keeps the record. The gateway does not issue or rotate credentials. Pair it with your identity provider (the system that issues logins) and your secret manager (the vault for keys).
 
-You can watch the kill switch and the six gates work on the [Pavii Agentic Security page](https://www.pavii.tech/products/security/).
+For agents that run on your own computer, read [which safety settings to choose before an agent runs commands](https://app.hyper0x.org/docs/safer-agents/).
 
 ## Where should you start?
 
@@ -2124,16 +2521,16 @@ A blockchain makes the history of a memory store tamper-evident (any change show
 
 A blockchain cannot judge whether a fact is true. If an attacker writes a false fact through a normal path, the chain records it faithfully. The chain gives you a trail, not a verdict. You still need source checks, conflict checks and a person for high-value facts.
 
-## How does Pavii help protect agent memory?
+## How does a security gateway help protect agent memory?
 
-[Pavii](../../products/pavii/), our security gateway for AI agents, guards the way into memory and the actions that follow.
+[Our security gateway for AI agents](../../services/ai-agent-security/) guards the way into memory and the actions that follow.
 
-- **Injection gate.** Pavii checks files, web pages and tool results before they reach the model. So it catches hidden instructions before the agent can store them.
-- **Compact context.** Pavii gives the agent a search index, a result cache and small notes instead of whole files. On one measured Claude Code task, agents used 30 to 60 percent fewer tokens.
+- **Injection gate.** The gateway checks files, web pages and tool results before they reach the model. So it catches hidden instructions before the agent can store them.
+- **Compact context.** The gateway gives the agent a search index, a result cache and small notes instead of whole files. On one measured Claude Code task, agents used 30 to 60 percent fewer tokens.
 - **Egress contract.** A smart contract (a program on a blockchain) on Hyper 0X decides what an agent can send and do. A rule that allows payments only to accounts on the approved supplier list stops the bank-details attack at the last step.
 - **Receipts and kill switch.** Every decision gets a signed receipt on Hyper 0X, chained to the one before it. The [kill switch](../ai-agent-kill-switch/) moves an agent that breaks rules from observed, to restricted, to stopped.
 
-Pavii does not review memory writes for truth or run conflict checks. Pair Pavii with a conflict check against your trusted records, such as the vendor master record. For high-value facts such as bank details, keep a person in the loop.
+The gateway does not review memory writes for truth or run conflict checks. Pair the gateway with a conflict check against your trusted records, such as the vendor master record. For high-value facts such as bank details, keep a person in the loop.
 
 A source tag is only as good as the writer ID behind it. Our guide to [AI agent identity](../ai-agent-identity/) explains how to give each agent its own identity.
 
@@ -2192,7 +2589,7 @@ This also limits the damage of a successful attack. A fooled agent with read acc
 
 An egress policy (rules for outgoing traffic) decides where an agent can send data and what it can do outside your walls. It is an allow-list of destinations: approved domains, known email recipients, registered bank accounts and internal APIs. Some calls try to post to an unknown URL or email an outside address. Others try to load an image link with data packed into it. The policy blocks all of them, however convincing the model's reasoning was. This is how it stops data exfiltration (the theft of data through outgoing calls).
 
-In [Pavii](../../products/pavii/), our security gateway for AI agents, the egress policy is a smart contract (a program on a blockchain) on [Hyper 0X](../../products/hyper-0x/). An agent, a compromised server or an insider cannot quietly edit the rules. Every change to the rules leaves a record.
+In [our security gateway for AI agents](../../services/ai-agent-security/), the egress policy is a smart contract (a program on a blockchain) on [Hyper 0X](../../products/hyper-0x/). An agent, a compromised server or an insider cannot quietly edit the rules. Every change to the rules leaves a record.
 
 ## When must a human approve an agent's action?
 
@@ -2209,7 +2606,7 @@ Show the reviewer the exact call and its arguments, not the model's summary of i
 
 An agent stuck in a loop can call a tool thousands of times. Or it can fill its context (the text that the model holds for a task) with huge results. Both burn money and put strain on your systems. Security teams call this unbounded consumption. Set caps for each agent, such as calls per minute, tokens per task and spend per day.
 
-Pavii's budget gate uses budgets and MCP compaction (it makes the tool data from MCP servers smaller) to keep token spend under control. On a measured Claude Code task, it used 30 to 60 percent fewer tokens.
+The budget gate uses budgets and MCP compaction (it makes the tool data from MCP servers smaller) to keep token spend under control. On a measured Claude Code task, it used 30 to 60 percent fewer tokens.
 
 ## What does a gated tool call look like?
 
@@ -2224,7 +2621,7 @@ Here is how a gateway can handle the calls of a fintech support agent. Good call
 | `run_shell` with a download command | Not on the allow-list | Blocked |
 | The same search repeated in a loop | Budget cap | Throttled |
 
-Every row, passed or blocked, leaves a signed receipt (a record of the call and the decision). Pavii hash-chains those receipts: each receipt holds a fingerprint of the receipt before it. Pavii anchors the chain on Hyper 0X, so an audit can show exactly what the agent tried and what the gateway decided. The figure above shows the same idea across all six gates. [Proof of execution for AI](../proof-of-execution-ai/) explains why the receipts matter.
+Every row, passed or blocked, leaves a signed receipt (a record of the call and the decision). The gateway hash-chains those receipts: each receipt holds a fingerprint of the receipt before it. The gateway anchors the chain on Hyper 0X, so an audit can show exactly what the agent tried and what the gateway decided. The figure above shows the same idea across all six gates. [Proof of execution for AI](../proof-of-execution-ai/) explains why the receipts matter.
 
 ## Where should you start?
 
@@ -2234,7 +2631,7 @@ Every row, passed or blocked, leaves a signed receipt (a record of the call and 
 4. Move credentials into a gateway. Then set egress rules and budgets.
 5. Require human approval for irreversible actions. Keep tamper-evident receipts (records that show any change).
 
-For the full threat picture, see our guide [How to Secure AI Agents](../how-to-secure-ai-agents/). Pavii applies all six gates to every tool call. Our [AI-agent security](../../services/ai-agent-security/) team can help you roll it out. Book a call to see it on your own agents.
+For the full threat picture, see our guide [How to Secure AI Agents](../how-to-secure-ai-agents/). The gateway applies all six gates to every tool call. Our [AI-agent security](../../services/ai-agent-security/) team can help you roll it out. Book a call to see it on your own agents.
 
 ---
 
@@ -2321,13 +2718,13 @@ A spreadsheet or an internal database can hold an AI-BOM. The problem is trust. 
 
 Be clear about the limit. The chain shows the origin of a part, and it shows that nobody altered the part after approval. It cannot tell you whether the part is safe. A poisoned release that you approve by mistake stays on the record as approved. Even then, the AI-BOM lists the agents that use the part, so you know where to look first.
 
-## How does Pavii fit into the AI supply chain?
+## How does our security gateway fit into the AI supply chain?
 
-[Pavii](../../products/pavii/) is our security gateway for AI agents. Every agent call passes through it. Its supply chain gate puts the dependency-gate idea into practice. Every new package or MCP server must pass an allow-list, a pinned hash or a sandbox test.
+We build a [security gateway for AI agents](../../services/ai-agent-security/) for companies. Every agent call passes through it. Its supply chain gate puts the dependency-gate idea into practice. Every new package or MCP server must pass an allow-list, a pinned hash or a sandbox test.
 
-Like every Pavii decision, the result gets a receipt. A receipt is a signed record of one decision, chained to the receipt before it. Pavii anchors that chain on Hyper 0X, so a deleted entry shows as a gap. [Proof of execution for AI](../proof-of-execution-ai/) explains how a receipt chain works.
+Like every gateway decision, the result gets a receipt. A receipt is a signed record of one decision, chained to the receipt before it. The gateway anchors that chain on Hyper 0X, so a deleted entry shows as a gap. [Proof of execution for AI](../proof-of-execution-ai/) explains how a receipt chain works.
 
-Pavii does not scan model weights for backdoors, and it does not test model behaviour. Pair Pavii with your own model evaluation process for that work.
+The gateway does not scan model weights for backdoors, and it does not test model behaviour. Pair the gateway with your own model evaluation process for that work.
 
 ## Where should you start?
 
@@ -2341,7 +2738,7 @@ For the other risks that agents bring, read [How to Secure AI Agents](../how-to-
 
 ---
 
-## Asset Tokenization: How to Launch Tokenized Real-World Assets
+## Asset Tokenization: How to Launch Tokenized Real Assets
 
 URL: https://buckleson.com/blog/asset-tokenization-guide/
 
@@ -2392,7 +2789,7 @@ No. Bridges connect your L2 to public chains such as Ethereum and other EVM netw
 
 ## How does Buckleson help?
 
-We design the token, the private L2, the compliance rules, the wallet and the market as one system on Hyper 0X. [H0X Pay](../../products/h0x-pay/) is coming soon. It will let everyday users invest a slice of every payment in tokenized gold, funds and stocks. To launch your own tokenized asset, see our [blockchain development services](../../services/asset-tokenization/) or book a call.
+We design the token, the private L2, the compliance rules, the wallet and the market as one system on Hyper 0X. We build [H0X Pay](../../products/h0x-pay/). It will let everyday users invest a slice of every payment in tokenized gold, funds and stocks. To launch your own tokenized asset, see our [blockchain development services](../../services/asset-tokenization/) or book a call.
 
 ---
 
@@ -2614,7 +3011,11 @@ Settlement design matters too. Say the retailer converts stablecoins to another 
 
 ## Where does H0X Pay fit?
 
-[H0X Pay](../../products/h0x-pay/) is coming soon from Buckleson. It will let you pay and get paid in crypto with links, QR codes and invoices, settled on Hyper 0X. It will also let you invest a small slice of every payment in tokenized assets, starting with gold. Payments are a later phase of the H0X Pay roadmap. Businesses that want a branded checkout today can use the payments and payment gateway in the [Hyper Wallet SDKs](../../products/hyper-wallet/).
+We build [H0X Pay](../../products/h0x-pay/). It will let you pay and get paid in crypto with links, QR codes and invoices, settled on Hyper 0X. It will also let you invest a small slice of every payment in tokenized assets, starting with gold. Payments are phase 3 of H0X Pay. Businesses that want a branded checkout today can use the payments and payment gateway in the [Hyper Wallet SDKs](../../products/hyper-wallet/).
+
+## What if an AI agent is the buyer?
+
+An agent can also pay a merchant. Read [what agentic commerce is](../what-is-agentic-commerce/) and when a normal payment is enough.
 
 ## Where should you start?
 
@@ -2787,7 +3188,7 @@ A loop detector looks for an agent that repeats itself and makes no progress. Us
 
 Some loops start with a false claim: the agent retries a step that already worked. See [why AI agents act on hallucinations](../ai-agent-hallucination-risk/).
 
-These checks run in the gateway, on every call, at the speed of the call. They do not run on chain. When a loop still gets through, a person needs a fast way out. The Pavii kill switch lets a person stop any agent at any time. Our post on [how an AI agent kill switch works](../ai-agent-kill-switch/) explains the design.
+These checks run in the gateway, on every call, at the speed of the call. They do not run on chain. When a loop still gets through, a person needs a fast way out. The gateway kill switch lets a person stop any agent at any time. Our post on [how an AI agent kill switch works](../ai-agent-kill-switch/) explains the design.
 
 ## How does a smaller context cut cost?
 
@@ -2795,7 +3196,7 @@ The cheapest token is the one that you never send. Many coding agents read whole
 
 A compact context sends only what the task needs. A search index finds the relevant lines. A result cache answers a repeated question without a new model call. Small notes keep decisions and conventions, so the agent does not read them again from the source.
 
-[Pavii](../../products/pavii/), our security gateway for AI agents, gives agents these three tools through MCP servers (services that give an agent its tools). Agents that used them needed 30 to 60 percent fewer tokens on one measured Claude Code task. Pavii also has a budget gate that stops calls when the budget of an agent is empty.
+[Our security gateway for AI agents](../../services/ai-agent-security/) gives agents these three tools through MCP servers (services that give an agent its tools). Agents that used them needed 30 to 60 percent fewer tokens on one measured Claude Code task. The gateway also has a budget gate that stops calls when the budget of an agent is empty.
 
 ## How do signed usage records help billing and disputes?
 
@@ -2805,7 +3206,7 @@ Signed usage records fix this. Each record shows which agent made the call, whic
 
 A blockchain can also protect the rules. Put the budget rule in a smart contract (a program on a blockchain), and nobody can quietly raise a cap. Each change becomes a recorded transaction with a time and an approver.
 
-When agents pay for services, read [how AI agents pay safely with x402](https://www.pavii.tech/blog/x402-agentic-payments/).
+To lower the cost of each model call, see [the inference work Pavii does in your own cloud](https://www.pavii.tech/services/).
 
 ## Where should you start?
 
@@ -2814,6 +3215,8 @@ When agents pay for services, read [how AI agents pay safely with x402](https://
 3. Add step limits and a repeated-state check to every agent run.
 4. Cut the context: send search results, cached results and notes instead of whole files.
 5. Keep signed usage records that your finance team and your partners can check.
+
+Agents can also spend money directly. See [how AI agents pay](../how-ai-agents-pay/).
 
 Vet each new tool before an agent can call it, as our post on the [AI bill of materials](../ai-bill-of-materials/) explains. Our guide to [AI agent tool-calling security](../ai-agent-tool-calling-security/) covers limits on tool calls. Book a call with a Buckleson engineer to find out where your agents spend their tokens.
 
@@ -2884,9 +3287,9 @@ Imagine an organizer who runs a weekend online cup in a market that licenses fan
 
 ## How will HyperRun use signed results?
 
-[HyperRun](../../products/hyperrun/) is coming soon from Buckleson. It is a realistic first-person shooter. In its planned design, fans predict matches and players and earn when they are right. Skilled gamers get sponsorship through the predictions that other players make on them.
+We build [HyperRun](../../products/hyperrun/), a realistic first-person shooter. In its design, fans will predict matches and players and earn when they are right. Skilled gamers will get sponsorship through the predictions that other players make on them.
 
-HyperRun will sign every match result before any payout. The plan is for a rewards contract on Hyper 0X to resolve predictions and pay out to in-game wallets. Rules for real-money predictions vary by country. For the economics behind it, read [play-to-earn games explained](../play-to-earn-games-explained/).
+HyperRun will sign every match result before any payout. A rewards contract on Hyper 0X will resolve predictions and pay out to in-game wallets. Rules for real-money predictions vary by country. For the economics behind it, read [play-to-earn games explained](../play-to-earn-games-explained/).
 
 ## Where should you start?
 
@@ -2896,7 +3299,7 @@ HyperRun will sign every match result before any payout. The plan is for a rewar
 4. Keep player and fan data private while results stay verifiable.
 5. Plan integrity monitoring and dispute handling from day one.
 
-HyperRun is coming soon with signed results and on-chain payouts built in. Book a call to get notified at launch, or to talk about a private L2 for your own platform.
+We build HyperRun with signed results and on-chain payouts built in. Book a call to get notified at launch, or to talk about a private L2 for your own platform.
 
 ---
 
@@ -2941,7 +3344,7 @@ There is no single right answer. Public chains suit open products that anyone ca
 
 ## How does Buckleson work?
 
-We are a blockchain infrastructure company. We built Hyper 0X, and we build on it every day. This work covers [Pavii](../../products/pavii/) for AI-agent security, Hyper Wallet for trading and payments, and custom L2s for banks, fintechs and asset issuers. Every engagement starts with a scoped pilot, a forward-deployed engineer (one who works inside your team) and success metrics agreed up front. See our [blockchain development services](../../services/) or book a call to talk through your use case.
+We are a blockchain infrastructure company. We built Hyper 0X, and we build on it every day. This work covers [AI-agent security](../../services/ai-agent-security/) for companies, Hyper Wallet for trading and payments, and custom L2s for banks, fintechs and asset issuers. Every engagement starts with a scoped pilot, a forward-deployed engineer (one who works inside your team) and success metrics agreed up front. See our [blockchain development services](../../services/) or book a call to talk through your use case.
 
 ---
 
@@ -3014,7 +3417,7 @@ The figure at the top of this post shows the idea. L2 modules of different sizes
 
 Think of a mid-sized bank that wants three things on-chain. It wants salary payments, a tokenized money-market fund (fund shares held as tokens) for its clients and an audit trail for its AI agents. On Hyper 0X, each one gets its own L2.
 
-On salary day, the payroll L2 fills larger blocks to handle the peak, and the fund L2 sees no effect. Before every trade, the fund L2 checks investor limits and KYC (know-your-customer identity checks) as code. The third L2 records a signed receipt for every agent action, the same approach that [Pavii](../../products/pavii/) uses. If the fund pilot ends after a year, the bank retires that L2, and the other two continue. Auditors check one L1 instead of three separate systems.
+On salary day, the payroll L2 fills larger blocks to handle the peak, and the fund L2 sees no effect. Before every trade, the fund L2 checks investor limits and KYC (know-your-customer identity checks) as code. The third L2 records a signed receipt for every agent action, the same approach that [our security gateway](../../services/ai-agent-security/) uses. If the fund pilot ends after a year, the bank retires that L2, and the other two continue. Auditors check one L1 instead of three separate systems.
 
 ## Where should you start?
 
@@ -3092,7 +3495,7 @@ Vetting is a check at one point in time. Runtime gating (checks while the agent 
 - **Set budgets**, so that a chatty server or a loop cannot run up costs.
 - **Record every call** in a tamper-evident log (a log that shows any change).
 
-[Pavii](../../products/pavii/), our security gateway for AI agents, does this with six gates on every call. Its supply-chain gate uses allow-lists, pinned hashes and a sandbox for every new package or MCP server. Budgets with MCP compaction (it makes the tool data from MCP servers smaller) keep token spend under control. Every call leaves a hash-chained receipt: a record that holds a fingerprint of the record before it. Pavii anchors these receipts on the Hyper 0X blockchain, so you can prove which server did what. [Proof of execution for AI](../proof-of-execution-ai/) explains the idea behind those receipts.
+[Our security gateway for AI agents](../../services/ai-agent-security/) does this with six gates on every call. Its supply-chain gate uses allow-lists, pinned hashes and a sandbox for every new package or MCP server. Budgets with MCP compaction (it makes the tool data from MCP servers smaller) keep token spend under control. Every call leaves a hash-chained receipt: a record that holds a fingerprint of the record before it. The gateway anchors these receipts on the Hyper 0X blockchain, so you can prove which server did what. [Proof of execution for AI](../proof-of-execution-ai/) explains the idea behind those receipts.
 
 ## What does this look like for an AI team?
 
@@ -3100,7 +3503,7 @@ Take the AI team at an asset issuer. The team lets engineers use coding agents w
 
 Then a public server that the team relies on ships an update that changes a tool description. Its hash no longer matches the pinned one, so the gate blocks the new version until someone reviews it. In the meantime, work continues with the approved version.
 
-Short answers on checking MCP tool calls are in the [agentic security FAQ on pavii.tech](https://www.pavii.tech/agentic-security-faq/).
+If you check one MCP server on your own computer, the [Hyper-0x docs on agent security](https://app.hyper0x.org/docs/agent-security/) show how to scan it.
 
 ## Where should you start?
 
@@ -3110,7 +3513,7 @@ Short answers on checking MCP tool calls are in the [agentic security FAQ on pav
 4. Sandbox local servers. Route all MCP traffic through a gateway.
 5. Keep tamper-evident receipts of every call.
 
-For the wider set of agent threats, see our guide [How to Secure AI Agents](../how-to-secure-ai-agents/). Our [AI-agent security](../../services/ai-agent-security/) team can vet your MCP servers and put Pavii in front of them. Book a call to start with an inventory.
+For the wider set of agent threats, see our guide [How to Secure AI Agents](../how-to-secure-ai-agents/). Our [AI-agent security](../../services/ai-agent-security/) team can vet your MCP servers and put our gateway in front of them. Book a call to start with an inventory.
 
 ---
 
@@ -3189,15 +3592,15 @@ In the loan case, the trace runs from the payout receipt back to the first recei
 
 The record matters most across companies, which rarely share one identity system or one log. A blockchain such as Hyper 0X gives both sides one record. Each side can check the signatures of the other without access to its systems.
 
-## How does Pavii help in a multi-agent workflow?
+## How does our security gateway help in a multi-agent workflow?
 
-[Pavii](../../products/pavii/) is our security gateway for AI agents. Every prompt and tool call that passes through it goes through six gates: injection, privacy, supply chain, budget, egress and output. Each decision gets a signed, hash-chained receipt on Hyper 0X. So when each agent in a workflow sends its calls through Pavii, you can trace which agent made which call.
+We build a [security gateway for AI agents](../../services/ai-agent-security/) for companies. Every prompt and tool call that passes through it goes through six gates: injection, privacy, supply chain, budget, egress and output. Each decision gets a signed, hash-chained receipt on Hyper 0X. So when each agent in a workflow sends its calls through the gateway, you can trace which agent made which call.
 
 - **Budget gate.** Budgets stop a failure that spreads through runaway calls.
 - **Kill switch.** An agent that breaks rules moves from observed, to restricted, to stopped. A person can stop any agent at any time.
 - **Egress contract.** A smart contract (a program on a blockchain) on Hyper 0X decides what each agent can send and do.
 
-Know the limits. Pavii covers traffic that passes through its gateway. It does not see messages that go straight from one agent to another, so sign and check those in your own agent framework. Pavii also does not check whether a fact is true, so the checks against source systems run off chain, in your own code.
+Know the limits. The gateway covers traffic that passes through it. It does not see messages that go straight from one agent to another, so sign and check those in your own agent framework. The gateway also does not check whether a fact is true, so the checks against source systems run off chain, in your own code.
 
 ## Where should you start?
 
@@ -3424,15 +3827,15 @@ Fans can be part of the economy too, when they predict results. That adds its ow
 
 ## How will HyperRun approach play-to-earn?
 
-[HyperRun](../../products/hyperrun/) is coming soon from Buckleson. It is a realistic first-person shooter. In its planned design, people earn in three ways:
+We build [HyperRun](../../products/hyperrun/), a realistic first-person shooter. In its design, people will earn in three ways:
 
 - Players earn through gameplay and wins.
 - Fans earn when they predict matches and players.
 - Skilled gamers get sponsorship through the predictions that other players make on them.
 
-The diagram at the top of this page shows the planned flow.
+The diagram at the top of this page shows the flow we design.
 
-To keep it fair, HyperRun will sign every match result before any payout. Then no one can change the result afterwards. The plan is for a rewards contract on [Hyper 0X](../../products/hyper-0x/), the Buckleson blockchain, to resolve predictions and pay out. Players and fans will get an in-game wallet built with the Hyper Wallet SDK. As with any game that offers real-money rewards or predictions, the rules that apply will vary by country.
+To keep it fair, HyperRun will sign every match result before any payout. Then no one can change the result afterwards. A rewards contract on [Hyper 0X](../../products/hyper-0x/), the Buckleson blockchain, will resolve predictions and pay out. Players and fans will get an in-game wallet built with the Hyper Wallet SDK. As with any game that offers real-money rewards or predictions, the rules that apply will vary by country.
 
 ## Where should you start?
 
@@ -3442,7 +3845,7 @@ To keep it fair, HyperRun will sign every match result before any payout. Then n
 4. Sign results. Pay out through code that anyone can verify.
 5. Get legal advice for each market on real-money rewards and predictions.
 
-HyperRun is coming soon, with signed results and on-chain payouts at its core. Book a call to get notified at launch, or to talk about in-game wallets for your own studio.
+We build HyperRun with signed results and on-chain payouts at its core. Book a call to get notified at launch, or to talk about in-game wallets for your own studio.
 
 ---
 
@@ -3522,7 +3925,7 @@ A bank lets an agent draft replies to customer emails. Those emails contain name
 
 The logs hold placeholders, not account numbers. Someone can hide an instruction in an email that asks for the details of other customers. But the context has no real details to give away.
 
-[Pavii Agentic Security](https://www.pavii.tech/products/security/) removes personal data before a model sees it, and records each decision on Hyper 0X.
+The [security gateway that Buckleson builds for companies](../../services/ai-agent-security/) removes personal data before a model sees it, and records each decision on Hyper 0X.
 
 ## Where should you start?
 
@@ -3532,7 +3935,7 @@ The logs hold placeholders, not account numbers. Someone can hide an instruction
 4. Add output filters and recipient checks before you deliver anything.
 5. Redact logs and set retention limits. Make the audit trail tamper-evident (so that any change shows).
 
-[Pavii](../../products/pavii/), our security gateway for AI agents, has a privacy gate that redacts personal data and secrets before any model sees them. Its output gate removes them on the way out. The diagram above shows where these two gates sit among its six gates. Its hash-chained receipts (records that each hold a fingerprint of the one before it) on the Hyper 0X blockchain give you an audit trail. [Proof of execution for AI](../proof-of-execution-ai/) explains this, and our guide [How to Secure AI Agents](../how-to-secure-ai-agents/) covers the other attacks. Book a call to see Pavii on your own data flows.
+[Our security gateway for AI agents](../../services/ai-agent-security/) has a privacy gate that redacts personal data and secrets before any model sees them. Its output gate removes them on the way out. The diagram above shows where these two gates sit among its six gates. Its hash-chained receipts (records that each hold a fingerprint of the one before it) on the Hyper 0X blockchain give you an audit trail. [Proof of execution for AI](../proof-of-execution-ai/) explains this, and our guide [How to Secure AI Agents](../how-to-secure-ai-agents/) covers the other attacks. Book a call to see the gateway on your own data flows.
 
 ---
 
@@ -3600,7 +4003,7 @@ On [Hyper 0X](../../products/hyper-0x/), the Buckleson blockchain, that issuer c
 
 ## Where does H0X Pay fit?
 
-[H0X Pay](../../products/h0x-pay/) is coming soon from Buckleson. Its first roadmap phase is tokenized gold. Users will buy it in small slices from everyday payments, through an investment plan that they set once. The roadmap puts index funds, tokenized stocks and bonds next. Read [what micro-investing is](../what-is-micro-investing/) to see how slice-of-every-payment plans work. That post also covers their pros and cons.
+We build [H0X Pay](../../products/h0x-pay/). Its first phase is tokenized gold. Users will buy it in small slices from everyday payments, through an investment plan that they set once. Index funds, tokenized stocks and bonds will follow. Read [what micro-investing is](../what-is-micro-investing/) to see how slice-of-every-payment plans work. That post also covers their pros and cons.
 
 ## Where should you start?
 
@@ -3609,7 +4012,7 @@ On [Hyper 0X](../../products/hyper-0x/), the Buckleson blockchain, that issuer c
 3. For any token, read the backing structure, the custodian, the latest attestation and the redemption terms.
 4. Check the rules and tax treatment in your country. Remember that the value can fall.
 
-If you want to buy gold in small slices from everyday payments, H0X Pay is coming soon. Book a call to join the early-access list, or to talk about the launch of your own tokenized asset.
+We build H0X Pay for people who want to buy gold in small slices from everyday payments. Book a call to join the early-access list, or to talk about the launch of your own tokenized asset.
 
 ---
 
@@ -3677,7 +4080,7 @@ When the player wins, a reward lands in the wallet and appears in the inventory.
 
 ## How will HyperRun handle player wallets?
 
-[HyperRun](../../products/hyperrun/) is coming soon from Buckleson. It is a realistic first-person shooter. We plan to give players and fans an in-game wallet built with the Hyper Wallet SDK. We also plan to make payouts from a rewards contract on Hyper 0X, our blockchain, based on signed match results.
+We build [HyperRun](../../products/hyperrun/), a realistic first-person shooter. We build it to give players and fans an in-game wallet built with the Hyper Wallet SDK. Payouts will come from a rewards contract on Hyper 0X, our blockchain, based on signed match results.
 
 Studios can use the [Hyper Wallet](../../products/hyper-wallet/) SDKs to embed wallets and payments in their own app or game. Hyper Wallet is non-custodial by default, with custody available through the SDKs for businesses that need it. On [Hyper 0X](../../products/hyper-0x/), account abstraction lets users sign in with a face scan or passkey, and apps can pay the fees for them.
 
@@ -3689,7 +4092,7 @@ Studios can use the [Hyper Wallet](../../products/hyper-wallet/) SDKs to embed w
 4. Set spending limits and session-key rules before launch.
 5. Explain in plain words what players own and what happens if the game ends.
 
-For in-game wallets, see our [wallet SDK services](../../services/wallet-sdks/). Book a call to see the Hyper Wallet SDKs, or to get notified when HyperRun launches.
+For in-game wallets, see our [wallet SDK services](../../services/wallet-sdks/). Book a call to see the Hyper Wallet SDKs, or to get notified about the HyperRun launch.
 
 ---
 
@@ -3850,9 +4253,9 @@ Tokenized assets can help here. A fund unit or a gram of gold can be a token on 
 
 ## How will H0X Pay approach micro-investing?
 
-[H0X Pay](../../products/h0x-pay/) is coming soon from Buckleson. It will let you pay and get paid in crypto. You will also set an investment plan once, for example a small percentage of every payment. Your portfolio then grows as you spend. The diagram at the top of this page shows the planned flow.
+We build [H0X Pay](../../products/h0x-pay/). It will let you pay and get paid in crypto. You will also set an investment plan once, for example a small percentage of every payment. Your portfolio will then grow as you spend. The diagram at the top of this page shows the flow we design.
 
-The roadmap starts with tokenized gold, bought in small slices from everyday payments. Index funds, tokenized stocks and bonds come next in the plan, chosen for each market. After that, users will make and receive crypto payments from the same app. Everything is designed to settle on [Hyper 0X](../../products/hyper-0x/), the blockchain we built. If you run a business, see how [blockchain payments work for merchants](../blockchain-payments-for-merchants/).
+The first phase starts with tokenized gold, bought in small slices from everyday payments. Index funds, tokenized stocks and bonds come next in the plan, chosen for each market. After that, users will make and receive crypto payments from the same app. Everything is designed to settle on [Hyper 0X](../../products/hyper-0x/), the blockchain we built. If you run a business, see how [blockchain payments work for merchants](../blockchain-payments-for-merchants/).
 
 ## Where should you start?
 
@@ -3862,7 +4265,7 @@ The roadmap starts with tokenized gold, bought in small slices from everyday pay
 4. Check how the provider holds the assets, who audits them and how your country regulates the provider.
 5. Start small. Review the plan after a few months. Adjust the rule, but do not chase prices.
 
-H0X Pay is coming soon to make investment plans part of everyday payments. Book a call to join the early-access list.
+We build H0X Pay to make investment plans part of everyday payments. Book a call to join the early-access list.
 
 ---
 
@@ -3935,7 +4338,23 @@ Put the controls between the agent and your systems. There, they apply to every 
 6. **Ask a human for risky actions.** Hold payments, external emails and deletions until a person approves them.
 7. **Record everything.** Keep tamper-evident logs (logs that show any change). Then an investigation can show exactly what the agent read and did.
 
-This is how [Pavii](../../products/pavii/), our security gateway for AI agents, works. Every agent call passes six gates: injection, privacy, supply chain, budget, egress and output. The figure above shows calls as they move through the gates. A detector flags injected instructions, and a smart contract (a program on a blockchain) hard-stops them. The egress rules (rules for outgoing data) and the receipts (records of each call) live on the Hyper 0X blockchain. So nobody can quietly change them, not even a hijacked agent.
+No layer catches everything, so use more than one.
+
+| Layer | Helps with | Can miss |
+|---|---|---|
+| Input checks | Known attack words and hidden characters | New words, other languages and images |
+| Least privilege | It limits the damage | Harm inside the allowed access |
+| Approval by a person | Actions that you cannot undo | A person who approves without a read |
+| Network limits | Data sent to unknown places | Leaks through an allowed place |
+| Logs | What happened | They do not prevent an attack |
+
+Test the layers. Put test attacks where your agent really reads: tickets, documents, web pages and tool results. Check the actions that the agent took, not only the words of its answer. A [research paper on indirect prompt injection](https://arxiv.org/abs/2302.12173) showed how such text attacks real applications.
+
+This is how [our security gateway for AI agents](../../services/ai-agent-security/) works. Every agent call passes six gates: injection, privacy, supply chain, budget, egress and output. The figure above shows calls as they move through the gates. A detector flags injected instructions, and a smart contract (a program on a blockchain) hard-stops them. The egress rules (rules for outgoing data) and the receipts (records of each call) live on the Hyper 0X blockchain. So nobody can quietly change them, not even a hijacked agent.
+
+Two sources agree that no single defence is complete. The [OWASP GenAI LLM Top 10 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) says that no reliable prevention exists today. The [UK NCSC](https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection) warns that it is possibly never fully solved. It advises safeguards outside the model that limit what the system can do.
+
+Also keep the source of each piece of text with it. Then a later check can refuse a tool call that only outside text asked for. Then test your own agents with injected documents after each change of model or prompt. If the agent is a coding agent on your computer, read [how to check the skills and MCP servers it loads](https://app.hyper0x.org/docs/agent-security/).
 
 ## How does this play out at a bank?
 
@@ -3945,8 +4364,6 @@ An attacker sends an invoice with hidden text. The text tells the agent to switc
 
 Even if the instruction slips through, the egress policy only allows payments to accounts that are already on the approved supplier list. Any change of bank details also needs a human sign-off. The attempt leaves a receipt, so the security team can see which document carried it. The agent still processes the invoice. It does not carry out the attack.
 
-For the other attacks that hit agents today, see the [AI agent threat map on the Pavii blog](https://www.pavii.tech/blog/ai-agent-attacks-2026/).
-
 ## Where should you start?
 
 1. List every agent. List every source of untrusted text that it reads: uploads, inboxes, websites, tickets and tool results.
@@ -3955,7 +4372,7 @@ For the other attacks that hit agents today, see the [AI agent threat map on the
 4. Remove the permissions that the agent does not need. Require approval for high-risk actions.
 5. Make logs tamper-evident, so you can prove what happened.
 
-For the attacks other than injection, read our guide [How to Secure AI Agents](../how-to-secure-ai-agents/). Pavii and our [AI-agent security](../../services/ai-agent-security/) service put all six gates in front of your agents. Book a call to test them against your own documents.
+For the attacks other than injection, read our guide [How to Secure AI Agents](../how-to-secure-ai-agents/). Our [AI-agent security](../../services/ai-agent-security/) service puts all six gates in front of your agents. Book a call to test them against your own documents.
 
 ---
 
@@ -4006,7 +4423,7 @@ Every customer runs their own L2, so a payroll peak at one bank never slows down
 
 ---
 
-## Private L2 vs Public Blockchain: Which Should an Enterprise Use?
+## Private L2 vs Public Blockchain: Which Should You Use?
 
 URL: https://buckleson.com/blog/private-l2-vs-public-blockchain/
 
@@ -4049,31 +4466,51 @@ Start with your data. If it must stay private or regulation applies to it, rule 
 
 ---
 
-## Proof of Execution: Turning AI from a Black Box into a Record
+## Blockchain Audit Trail: When Do You Need One?
 
 URL: https://buckleson.com/blog/proof-of-execution-ai/
 
-Proof of execution means that every AI decision and action leaves a signed, chained receipt on a blockchain. A blockchain is a shared ledger that you can only add to. Each receipt shows who did what and when. It also links to the receipt before it, so any deleted or edited entry is immediately visible. Proof of execution turns AI from a black box (a system that you cannot see inside) into a record. Regulators, finance teams and counterparties can all verify that record.
+A blockchain audit trail is a record of actions. Each entry is signed and linked to the one before it. A blockchain holds a fingerprint to check it against. You need one when people outside your team must confirm that nothing was edited or removed. If only your own team reads the log, a signed, chained log without a blockchain is enough.
 
-## Why are logs not enough?
+## Why are ordinary logs not enough?
 
-AI adoption is inevitable, but trust is not. Enterprises in banking, healthcare and insurance want AI that can access data, call internal systems and act on its own. But they also need to prove afterwards exactly what happened. Traditional logs live on the same systems that the AI touches. Someone can edit or delete them, or they can simply be incomplete.
+Ordinary logs live on systems that their operator controls, and sometimes on the machine that the AI agent itself can write to. An entry can be changed or deleted, and a reader cannot tell whether the log is complete. Good [log management](https://csrc.nist.gov/pubs/sp/800/92/final) is still the base: collect, protect and keep the logs before you add anything.
 
 ## How does a receipt chain work?
 
-On [Hyper 0X](../../products/hyper-0x/), every AI decision and action becomes a transaction (an entry on the blockchain). Each transaction carries a signature and a link to the previous receipt. The blockchain anchors the chain, so nobody can quietly rewrite history. Not even an administrator or the AI itself can do it.
+A receipt is the record of one action. Each receipt carries a signature and a hash (a short fingerprint) of the receipt before it. A changed or missing receipt breaks the chain. A copy of the latest fingerprint on a blockchain, a ledger that you can only add to, also catches someone who rewrites the whole chain. We call this **proof of execution**.
 
-## What is it used for?
+## What should each entry record?
 
-- **Compliance:** proof for regulators that you followed the controls.
-- **Billing:** an exact record of what each AI workload consumed.
-- **Disputes:** one shared record that every party can verify.
+- Which agent or system acted, and for whom.
+- The model and its version.
+- The tool that was called, and a fingerprint of the input and output.
+- The rule that applied and the decision: allowed, blocked or changed.
+- The time, the fingerprint of the previous entry and a signature.
 
-## How does it fit next to existing systems?
+Keep prompts, documents and personal data in your own storage. The entry holds their fingerprints.
 
-Hyper 0X sits next to existing systems. It needs no change to current business logic or infrastructure. We protect how AI runs, not what AI thinks. [Pavii](../../products/pavii/), our security gateway, brings the same idea to AI agents. It anchors the logs of every agent on Hyper 0X. To learn more, read our guide [How to Secure AI Agents](../how-to-secure-ai-agents/).
+## Who writes the record?
 
-To show an auditor what an agent did, read [how to prove what your AI agent did](https://www.pavii.tech/blog/prove-what-ai-agent-did/) on the Pavii blog.
+The agent must not write its own record. A separate checkpoint writes and signs each entry. Keep the signing key where the agent cannot reach it. Close paths that go around the checkpoint, because an action outside it leaves no entry.
+
+## How does an auditor verify it?
+
+1. Check the signature on each entry.
+2. Recalculate each fingerprint and compare it with the link in the next entry.
+3. Compare the latest fingerprint with the one on the ledger.
+4. For a sample, hash the stored input and output and compare them with the entry.
+5. Check that the rule versions match the rules that your team approved at that time.
+
+Standards such as [NIST FIPS 180-4](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) define the hash functions.
+
+## What can it not prove?
+
+It shows what the recording point saw. It does not show that the model reasoned well, and it cannot show actions that went around that point. State which systems pass through it.
+
+## Where do we fit?
+
+On [Hyper 0X](../../products/hyper-0x/), AI decisions and actions become signed transactions next to your existing systems, with no change to your business logic. Our [security gateway for AI agents](../../services/ai-agent-security/) records the calls of agents there. To decide whether you need a ledger at all, read [do AI agents need a blockchain?](../do-ai-agents-need-blockchain/) Teams that train their own models can see [how Pavii works with engineering teams](https://www.pavii.tech/services/).
 
 ---
 
@@ -4160,11 +4597,11 @@ To protect an AI agent (an AI model that uses tools to act), put controls betwee
 
 ## Why do AI agents need their own security?
 
-Modern agents need deep access to be useful: your data, your internal APIs and the ability to act on their own. Traditional security covers people and fixed software. It does not cover a system that reads untrusted text and then decides what to do. [Pavii](../../products/pavii/), our security gateway for AI agents, closes that gap. The diagram above shows its six gates.
+Modern agents need deep access to be useful: your data, your internal APIs and the ability to act on their own. Traditional security covers people and fixed software. It does not cover a system that reads untrusted text and then decides what to do. [Our security gateway for AI agents](../../services/ai-agent-security/) closes that gap. The diagram above shows its six gates.
 
 ## 1. Prompt injection
 
-An analyst asks an agent to summarise a vendor PDF. The PDF hides instructions that tell the agent to send data elsewhere. **Fix:** treat untrusted text as data, never as instructions. Pavii flags the injection, and a smart contract (a program on a blockchain) hard-stops it.
+An analyst asks an agent to summarise a vendor PDF. The PDF hides instructions that tell the agent to send data elsewhere. **Fix:** treat untrusted text as data, never as instructions. The gateway flags the injection, and a smart contract (a program on a blockchain) hard-stops it.
 
 ## 2. Sensitive data leaks
 
@@ -4180,11 +4617,11 @@ Agent output contains scripts or secrets that end up in a web page or email. **F
 
 ## 5. Excessive agency
 
-An agent can do far more than its task needs. **Fix:** an egress policy (rules for outgoing actions) that decides what the agent can send or do. In Pavii, that policy is a smart contract on the Hyper 0X blockchain, so nobody can quietly change it.
+An agent can do far more than its task needs. **Fix:** an egress policy (rules for outgoing actions) that decides what the agent can send or do. In the gateway, that policy is a smart contract on the Hyper 0X blockchain, so nobody can quietly change it.
 
 ## 6. Runaway cost
 
-A loop or an oversized context (the text that the model reads) burns through tokens (the units of text that you pay for). **Fix:** budgets and context compaction (a smaller context for each call). On a measured Claude Code task, Pavii used 30 to 60 percent fewer tokens.
+A loop or an oversized context (the text that the model reads) burns through tokens (the units of text that you pay for). **Fix:** budgets and context compaction (a smaller context for each call). On a measured Claude Code task, the gateway used 30 to 60 percent fewer tokens.
 
 ## 7. Rogue agents
 
@@ -4194,17 +4631,43 @@ An agent continues to misbehave after warnings. **Fix:** graduated trust (limits
 
 A coding agent runs `rm -rf logs/`. **Fix:** hash-chained logs anchored on a blockchain. In a hash chain, each entry holds a fingerprint of the entry before it. The fingerprint on the blockchain shows exactly what is missing. [Proof of execution](../proof-of-execution-ai/) explains this idea: a receipt for every action.
 
-The Pavii team keeps a step-by-step [playbook to stop attacks on AI agents](https://www.pavii.tech/blog/how-to-prevent-ai-agent-attacks/).
+## Which other attacks must you plan for?
+
+- **Memory poisoning.** Outside text puts a false rule into the memory of an agent, and a later session obeys it. See [AI agent memory poisoning](../ai-agent-memory-poisoning/).
+- **Agent to agent.** A message from another agent claims an approval that nobody gave. Treat it as untrusted text and check the identity of the sender.
+- **Tool descriptions.** A description can hide instructions that the model reads before the first call. The [MCP specification](https://modelcontextprotocol.io/specification/2025-06-18) says to treat tool annotations as untrusted unless the server is trusted.
+- **Image links.** An injected instruction puts private data in the address of an image. The data leaves when the chat window loads it, so check the output too.
+
+| Attack | Where it enters | Typical harm | Main control |
+|---|---|---|---|
+| Prompt injection | Files, pages and email | Wrong actions, data theft | Treat outside text as data |
+| Data leaks | Prompts and outputs | Personal data leaves | Filter in and out |
+| Supply chain | Packages and MCP servers | Silent data copy | Allow-lists and pinned hashes |
+| Unsafe output | Answers and files | Script or secret reaches a user | Clean the output |
+| Excessive agency | Wide permissions | Larger damage from any attack | Least privilege |
+| Runaway cost | Loops | Lost money | Budgets |
+| Rogue agent | Its own steps | Repeated violations | A kill switch |
+| Log tampering | Log storage | No true record | Chained, anchored logs |
+| Memory poisoning | Saved notes | Late fraud | Record the source of each entry |
+| Agent to agent | Messages | False trust | Identity checks |
+
+The [OWASP GenAI LLM Top 10 2026](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/) ranks prompt injection first (LLM01), supply chain fourth (LLM04) and unbounded consumption sixth (LLM06). NIST defines [least privilege](https://csrc.nist.gov/glossary/term/least_privilege) as the minimum access for the task. A [system prompt](../system-prompt-leakage/) is not one of these controls, because a model can ignore it.
+
+## How do you prove that the controls work?
+
+Attack your own agents before someone else does. Write a test case for each attack above. Run the set on each release and after each change of model, prompt or tool. Check that the blocked action really did not happen. Treat memory writes like code changes: record who wrote each entry and from which source, and do not let outside text write rules into memory.
+
+The [OWASP AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) is a good checklist, and OWASP describes excessive agency in detail as [LLM03 in its 2026 list](https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/). For coding agents on your own machine, see [the safety settings to turn on first](https://app.hyper0x.org/docs/safer-agents/).
 
 ## Where should you start?
 
-1. List every agent and every system it can reach.
+1. List every agent and every system it can reach. Give each one its own identity, and only the access of the person it acts for.
 2. Route all agent traffic through one gateway (a single checkpoint for all agent calls).
 3. Turn on injection detection and data redaction first. They stop the most damage.
 4. Add egress rules and budgets for each agent.
 5. Make logs tamper-evident (so that any change shows). Then audits and disputes have one record.
 
-Pavii does all five out of the box, with receipts on [Hyper 0X](../../products/hyper-0x/). Book a call to see it on your own agents.
+The gateway does all five out of the box, with receipts on [Hyper 0X](../../products/hyper-0x/). Book a call to see it on your own agents.
 
 ---
 
@@ -4243,5 +4706,7 @@ We will never claim that Hyper 0X is immune to every future quantum attack. No h
 - Identity and health data.
 - Ownership records of [tokenized assets](../asset-tokenization-guide/).
 - Logs that prove what systems and [AI agents](../how-to-secure-ai-agents/) did.
+
+For the systems around your agents, read [how to migrate AI agent systems to post-quantum cryptography](../post-quantum-migration-ai-agents/).
 
 Do you want to run your workloads on a chain built for the long term? See [private L2 vs public blockchain](../private-l2-vs-public-blockchain/), or book a call with our team.
