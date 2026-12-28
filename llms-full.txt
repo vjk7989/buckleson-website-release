@@ -10,7 +10,7 @@ URL: https://buckleson.com/about/
 
 Buckleson builds blockchain infrastructure for agentic security. We are not a crypto company. We rebuild systems where traditional technology cannot solve the problem, such as shared records, private data and payments that must be safe and cheap. Today, we use blockchain to protect the new, AI-driven internet.
 
-Buckleson is the parent company of Hyper-0x (https://app.hyper0x.org/) and Pavii (https://www.pavii.tech/).
+Related sites: Hyper-0x (https://app.hyper0x.org/) and Pavii (https://www.pavii.tech/).
 
 Founder: Vijay Tadepalli, Founder.
 
@@ -148,7 +148,7 @@ Q: Where do the models run?
 A: In your own cloud. If you do not have one set up for models, we help you set it up.
 
 Q: Who secures the AI agents?
-A: AI agent security is a Buckleson service. Pavii is a Buckleson company.
+A: AI agent security is a Buckleson service.
 
 ---
 
