@@ -7,7 +7,7 @@ Related sites:
 - [Pavii](https://www.pavii.tech/): connects your AI systems, trains models on your code and runs them in your own cloud.
 
 - Who we are: A company that builds blockchain infrastructure for agentic security, on its own blockchain.
-- What we build: Security for AI agents and LLMs, custom blockchains, asset tokenization, and crypto wallets and exchanges.
+- What we build: Security for AI agents and LLMs, a quantum-safe layer for existing applications, custom blockchains, asset tokenization, and crypto wallets and exchanges.
 - Main product: Hyper 0X: a permissioned, post-quantum-resistant L1 with a private L2 for every customer.
 - Products: Hyper 0X, Pavii and Hyper Wallet & SDKs. We also build H0X Pay and HyperRun.
 - Who it is for: Teams that run AI agents, and banks, fintechs and asset issuers.
@@ -45,6 +45,9 @@ Related sites:
 
 ## Guides
 
+- [Is Post-Quantum TLS Enough? What It Does Not Cover](https://buckleson.com/blog/is-post-quantum-tls-enough/): Post-quantum TLS protects data on its way. Stored data, signatures, certificates and old recorded traffic each need their own step. Here is the list.
+- [Can You Quantum-Proof an Application You Already Run?](https://buckleson.com/blog/quantum-safe-existing-applications/): Make an existing application quantum-safe and keep its business logic. What a layer in front of it does, how to add it and what nobody can promise.
+- [Which Systems Should You Make Quantum-Safe First?](https://buckleson.com/blog/what-to-make-quantum-safe-first/): Start where recorded data stays valuable longest. How to rank your systems by secret life, exposure and time to change, with an example table.
 - [How Do You Give an AI Agent a Wallet With Limits?](https://buckleson.com/blog/ai-agent-wallet-limits/): Spend permissions, Safe allowances, wallet policies and virtual cards: how each limits an AI agent, how to revoke access and which receipts to keep.
 - [Do AI Agents Need a Blockchain?](https://buckleson.com/blog/do-ai-agents-need-blockchain/): Most AI agents do not need a blockchain. See what blockchain for AI agents means, when a signed log is enough and when others must verify the record.
 - [Post-Quantum Migration for AI Agent Systems](https://buckleson.com/blog/post-quantum-migration-ai-agents/): Migrate AI agent systems to post-quantum cryptography: inventory every key and signature, protect long-lived data first, then move in tested steps.
