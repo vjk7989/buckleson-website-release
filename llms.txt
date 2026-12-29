@@ -35,12 +35,13 @@ Related sites:
 
 ## Services
 
-- [Blockchain development services](https://buckleson.com/services/): AI-agent security, custom blockchains, asset tokenization, wallets and exchanges, wallet SDKs and forward-deployed engineering.
+- [Blockchain development services](https://buckleson.com/services/): AI-agent security, quantum-safe security for existing applications, custom blockchains, asset tokenization, wallets and exchanges, wallet SDKs and forward-deployed engineering.
 - [Custom blockchains and private L2s](https://buckleson.com/services/custom-blockchains/): We build custom blockchains as private L2s on Hyper 0X: your rules, your validators, per-party encryption and bridges to EVM chains, Solana and Sui.
 - [Asset tokenization](https://buckleson.com/services/asset-tokenization/): Tokenize gold, funds, bonds, invoices or property. We build the token, the compliance rules, the investor wallet and the market, settled on Hyper 0X.
 - [Custom wallets, exchanges and compliance](https://buckleson.com/services/wallets-exchanges/): We build crypto wallets and exchanges the way we built Hyper Wallet: on-chain order books, atomic settlement, no seed phrases and compliance as code.
 - [Wallet SDKs for your apps](https://buckleson.com/services/wallet-sdks/): Embed secure wallets, payments and a payment gateway in your apps and games. We integrate the SDK, sign and check every transfer, and keep one audit trail.
 - [AI-agent security](https://buckleson.com/services/ai-agent-security/): We protect your AI agents. Every prompt and tool call goes through six gates, with on-chain rules, a kill switch and tamper-proof receipts on Hyper 0X.
+- [Quantum-safe application security](https://buckleson.com/services/quantum-safe-security/): Post-quantum migration for applications that you already run: a layer in front with hybrid X25519 + ML-KEM-768 keys. Your business logic stays the same.
 - [Forward-deployed engineering](https://buckleson.com/services/forward-deployed-engineering/): Buckleson engineers work inside your team to connect Hyper 0X to your systems, public chains, bank ledgers and APIs, from a scoped pilot to production.
 
 ## Guides

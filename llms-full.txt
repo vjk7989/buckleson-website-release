@@ -410,7 +410,7 @@ For the order of your systems, see [which systems to make quantum-safe first](..
 
 ## Where does Buckleson fit?
 
-The layer that we build covers the connections in front of your application, the access rules and the records on [Hyper 0X](../../products/hyper-0x/). It does not change your database, your signatures or your certificates. We tell you which of them need a step, and you plan it with your team. See [how the layer works with an application that you already run](../quantum-safe-existing-applications/).
+[The layer that we build](../../services/quantum-safe-security/) covers the connections in front of your application, the access rules and the records on [Hyper 0X](../../products/hyper-0x/). It does not change your database, your signatures or your certificates. We tell you which of them need a step, and you plan it with your team. See [how the layer works with an application that you already run](../quantum-safe-existing-applications/).
 
 ---
 
@@ -473,7 +473,7 @@ It does not change data in the database of your application, or the signatures a
 
 ## Where does Buckleson fit?
 
-We build this layer for applications that companies already run, with the rules and the records on Hyper 0X. We look at your connections first, then we plan a pilot with one application. Read about [custom blockchains](../../services/custom-blockchains/), or [book a call](../../contact/).
+We build this layer for applications that companies already run, with the rules and the records on Hyper 0X. We look at your connections first, then we plan a pilot with one application. See [our quantum-safe security service](../../services/quantum-safe-security/), or [book a call](../../contact/).
 
 ---
 
@@ -547,7 +547,7 @@ If the first application on your list is hard to change, read [how to make an ap
 
 ## Where does Buckleson fit?
 
-We help companies rank their systems and add a quantum-safe layer in front of the first one. Its rules and records are on [Hyper 0X](../../products/hyper-0x/), our own blockchain. The layer covers the connections. Stored data, signatures and certificates need their own step, as we explain in [what post-quantum TLS does not cover](../is-post-quantum-tls-enough/). [Book a call](../../contact/), and bring your list.
+We help companies rank their systems and add [a quantum-safe layer](../../services/quantum-safe-security/) in front of the first one. Its rules and records are on [Hyper 0X](../../products/hyper-0x/), our own blockchain. The layer covers the connections. Stored data, signatures and certificates need their own step, as we explain in [what post-quantum TLS does not cover](../is-post-quantum-tls-enough/). [Book a call](../../contact/), and bring your list.
 
 ---
 
