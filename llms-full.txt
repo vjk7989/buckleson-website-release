@@ -1,6 +1,6 @@
 # Buckleson
 
-Buckleson builds blockchain infrastructure for agentic security. We protect AI agents, LLMs and AI teams, and build private chains for finance applications.
+Buckleson makes existing applications quantum-safe with a layer on its own blockchain, builds custom blockchains and protects AI agents.
 
 ---
 
@@ -338,7 +338,7 @@ A: Yes, when the wallet supports them correctly. A passkey signs with a key that
 
 ### Post-quantum security
 
-Q: Can we quantum-proof an application that we already run?
+Q: Can we make an application that we already run quantum-safe?
 A: Yes, you can make its connections quantum-safe, and your business logic stays the same. A layer in front of the application does this. Quantum-safe means that the connections resist the quantum attacks known today. No honest engineer can promise more. Stored data, signatures and certificates need their own step.
 
 Q: Can quantum computers break blockchains?
@@ -351,13 +351,353 @@ Q: Is SHA-256 safe against quantum computers?
 A: Mostly, yes. The best known quantum attack on hash functions, Grover's algorithm, cuts the effective security in half. SHA-256 still keeps a very large margin. Signatures and key exchange are the parts to replace.
 
 Q: What is ML-KEM?
-A: ML-KEM is the post-quantum standard for key encapsulation. NIST published it as FIPS 203 in August 2024, and it is based on the Kyber algorithm. Two parties use it to agree on a shared secret. Nobody knows a way for a quantum computer to break it.
+A: ML-KEM is the post-quantum standard for key encapsulation. NIST published it as FIPS 203 in August 2024, and it is based on the Kyber algorithm. Two parties use it to agree on a shared secret. No practical attack on it is known. In December 2026, NIST said that it stays confident in its post-quantum standards.
 
 Q: Why combine X25519 with ML-KEM instead of using ML-KEM alone?
-A: Two locks are safer than one. X25519 has resisted classical attacks for decades. ML-KEM is designed to resist quantum attacks. A hybrid key exchange stays secure while either one holds. So if someone finds a flaw in the newer algorithm later, your data stays protected. Hyper 0X uses this hybrid on every connection.
+A: Two locks are safer than one. ML-KEM is designed to resist quantum attacks. X25519 is a second lock in case someone finds a flaw in ML-KEM. In December 2026, US agencies reported discoveries that affect some cryptography in use today, so do not rely on one method alone. Hyper 0X uses this hybrid on every connection.
 
 Q: Do we need post-quantum encryption now?
-A: Yes, if your data must stay secret for years. Attackers can record encrypted traffic today and decrypt it when quantum computers are ready. Add the years that your data must stay secret to the years that a migration takes. If that total is longer than the time until such computers exist, you are already late.
+A: Yes. In December 2026, NIST asked organizations to speed up their move, high-risk systems first. It is most urgent if your data must stay secret for years. Attackers can record encrypted traffic today and decrypt it when quantum computers are ready. Add the years that your data must stay secret to the years that a migration takes. If that total is longer than the time until such computers exist, you are already late.
+
+---
+
+## The AI Cryptography Warning of 2026: What Should You Do Now?
+
+URL: https://buckleson.com/blog/ai-cryptography-warning-what-to-do/
+
+You do not need to switch anything off, but you need to start now. Turn on the hybrid post-quantum key exchange, and check your certificate chain before the browser dates in 2027. Official pages say that some cryptography in use today is affected, and they name no algorithm.
+
+Last checked: 30 December 2026.
+
+## What did the official pages say?
+
+| Page | What it says |
+|---|---|
+| [US joint statement, 2 December](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities), published by CISA | US AI companies disclosed discoveries that affect the security of some cryptography in use. The current assessment is that there is no immediate and widespread threat. Industry and government must upgrade quickly. |
+| [NIST statement, 3 December](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) | NIST remains confident in its post-quantum standards. Move to them much faster, with high-risk systems first. A stricter timeline to retire older algorithms will follow. |
+| [UK NCSC statement, 2 December](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography) | Organisations with high value data, critical systems or complex dependencies must work to the NCSC timelines. The highest priority actions are due by 1 January 2031. Most users need a measured approach. |
+
+None of these three pages names the affected algorithm. The NIST and UK pages also refer to reports or advice of the NSA, the US National Security Agency. We do not quote the NSA advisory here, because we did not read the original.
+
+**Post-quantum** cryptography means methods that are designed to resist attacks from quantum computers as well as from normal computers.
+
+## What do experts think?
+
+The points in this section are opinions of named people. They are not official statements.
+
+- Cryptography engineer [Filippo Valsorda](https://words.filippo.io/nsa-advisory/) reads the NSA advisory to mean that 256-bit elliptic curves are likely broken or weaker than expected. He names P-256, X25519 and Ed25519.
+- Security technologist [Bruce Schneier](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) wrote that a reliable source told him that P-256 was broken. He adds that cryptographers use "broken" in a different way from most people.
+- Author [Marin Ivezic](https://postquantum.com/post-quantum/is-p256-broken/) plans on the assumption that P-256 is affected. He says that he cannot be certain.
+
+An **elliptic curve** is the mathematics behind many keys and signatures on the web. P-256 and X25519 are two common curves.
+
+## Why does the hybrid key exchange still help?
+
+A **key exchange** is how two machines agree on a secret key. A **hybrid** key exchange uses two methods together. In TLS 1.3, the common one is X25519MLKEM768, which [RFC 10024](https://www.rfc-editor.org/rfc/rfc10024) defines. It combines X25519 with ML-KEM-768, a post-quantum method.
+
+The design keeps the key safe while at least one of the two methods stays secure. So if X25519 fails, the connection still depends on ML-KEM. This does not protect traffic that someone recorded before you turned it on.
+
+## Which browser and certificate dates are set?
+
+A **certificate authority** (CA) signs the certificate of your website. Your certificate links to a trusted root certificate through a chain of CA certificates.
+
+| Date | What happens | Source |
+|---|---|---|
+| 23 February 2027 | Windows: Microsoft plans to remove trust in P-256 root certificates of its root program | [Microsoft Trusted Root Program](https://github.com/TrustedRootProgram/Program-Requirements/blob/main/Announcements.md#december-4-2026) |
+| 15 March 2027 | Edge plans to stop trust in site certificates that chain to a CA with a P-256 key | [Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/) |
+| 15 March 2027 | Chrome plans to block such chains when they end at a root in the Chrome Root Store | [Chrome Root Program](https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o/m/F3coxh88BgAJ) |
+
+Chrome says that the key in your own site certificate is not affected for now. It still asks site operators to move that key away from P-256.
+
+## What do these dates not cover?
+
+The Chrome notice covers only chains that end at a root in the Chrome Root Store. A private CA that your company runs for internal systems is outside that notice. The Edge post does not say how it treats private CAs, so test your internal sites in Edge.
+
+We suggest that you set your own date for internal certificates, signing keys and identity tokens. A browser notice will not do that for you.
+
+## What can you do this week?
+
+These five actions are our suggestions.
+
+1. **Turn on X25519MLKEM768** on your public web servers, gateways and load balancers. Then check what a real connection agreed on.
+2. **Check every certificate chain.** Look for a P-256 key in each CA certificate, including the root. If you find one, ask your CA or hosting provider for a new chain.
+3. **Check renewals and pins.** Chrome warns that a 90-day certificate from a P-256 CA, issued on or after 15 December 2026, will stop working in Chrome before it expires. Find applications that accept only one fixed CA certificate.
+4. **List your signatures.** Include private CAs, software signing, identity tokens, VPN keys and SSH keys. Note who can replace each one.
+5. **Ask your suppliers for dates.** Use our [questions for a post-quantum vendor](../questions-to-ask-post-quantum-vendor/).
+
+## What comes after this week?
+
+Order your systems by how long their data must stay secret and how long a change takes. See [which systems to make quantum-safe first](../what-to-make-quantum-safe-first/). Then check [what post-quantum TLS does not cover](../is-post-quantum-tls-enough/).
+
+## Where does Buckleson fit?
+
+[Our quantum-safe security service](../../services/quantum-safe-security/) puts a layer in front of an application that you already run. It covers the connections, the access rules and the records on Hyper 0X. Stored data, signatures and certificates need their own steps.
+
+---
+
+## Quantum-Safe Connections: CDN, Load Balancer or Own Layer?
+
+URL: https://buckleson.com/blog/cdn-load-balancer-or-quantum-safe-layer/
+
+A CDN or a load balancer is often enough to make your connections post-quantum, and then you do not need a specialist. A **CDN** is a network of servers that stands between visitors and your site. A **load balancer** spreads requests over your servers. Another layer helps when those products do not reach a route. It also helps when others must check your rules and records.
+
+We read the documentation of each vendor on 30 December 2026. We did not test these products side by side. Features change, so check the linked pages.
+
+## Where does the encrypted connection end?
+
+**TLS**, the standard protocol for encrypted connections, protects one connection at a time. The machine where it ends handles the request. The route behind it is a new connection.
+
+- **Cloudflare** manages [two connections](https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/): visitor to Cloudflare, and Cloudflare to your server.
+- **AWS Application Load Balancer** [ends the front connection and decrypts requests](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-https-listener.html) before it sends them to your servers. AWS names a Network Load Balancer with a TCP listener as a way to pass the encrypted traffic through.
+- **F5** says that its platform applies post-quantum cryptography [where encryption ends](https://www.f5.com/solutions/post-quantum-cryptography-readiness).
+
+## What does each vendor say about visitors?
+
+A **hybrid** key exchange uses a classic method and ML-KEM, the post-quantum method, together. TLS 1.3 groups for it are in [RFC 10024](https://www.rfc-editor.org/rfc/rfc10024).
+
+- **Cloudflare:** all sites and APIs that it serves over TLS 1.3 [support the hybrid](https://developers.cloudflare.com/ssl/post-quantum-cryptography/). The connection is protected only if the client supports it too.
+- **Amazon CloudFront:** it supports [`X25519MLKEM768` and `SecP256r1MLKEM768`](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-viewer-protocols-ciphers.html), with TLS 1.3 only.
+- **AWS load balancers:** security policies with `PQ` in the name [offer the hybrid](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html). The console selects one by default. The command line, CloudFormation and CDK select an older policy without `PQ` by default. Check yours.
+- **F5:** it offers hybrid post-quantum encryption in [BIG-IP, NGINX Enterprise and Distributed Cloud](https://www.f5.com/solutions/post-quantum-cryptography-readiness).
+
+## What about the route behind it?
+
+- **Cloudflare:** it [supports the hybrid to your server](https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/), if your server supports it. To require it on every connection, Cloudflare says to let your server accept only TLS 1.3 and hybrid groups. Cloudflare Tunnel uses a post-quantum key agreement by default.
+- **Amazon CloudFront:** we did not find a post-quantum group on the [page about connections to your server](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/secure-connections-supported-ciphers-cloudfront-to-origin.html).
+- **AWS Application Load Balancer:** if a listener uses a post-quantum policy, connections to your servers [use a post-quantum policy too](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html). Your server must support the hybrid to use it.
+- **F5:** it says that BIG-IP protects [client and server connections](https://www.f5.com/solutions/post-quantum-cryptography-readiness).
+
+## What about old clients and daily operation?
+
+| Option | Old clients | Who runs it |
+|---|---|---|
+| Cloudflare | A client without the hybrid does not get a post-quantum connection ([source](https://developers.cloudflare.com/ssl/post-quantum-cryptography/)) | Cloudflare runs the network. You set up your site and server |
+| AWS load balancer | The recommended policy also accepts classic TLS 1.3 and TLS 1.2 ([source](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/describe-ssl-policies.html)) | AWS offers the policies. [You choose them](https://aws.amazon.com/security/post-quantum-cryptography/) |
+| F5 | F5 says that hybrid support keeps backward compatibility ([source](https://www.f5.com/solutions/post-quantum-cryptography-readiness)) | Depends on the product. Ask F5 who operates it for you |
+| Our layer | You decide: accept them for a limited time, or refuse them ([source](../../services/quantum-safe-security/)) | We run it, or your team does |
+
+## When is a CDN or load balancer enough?
+
+This is our advice. Use what you already have when all of these are true:
+
+1. Your traffic already goes through one of these products.
+2. You can turn the hybrid on for the front connection and the route behind it.
+3. Nobody can reach your server around it.
+4. Your own logs are enough to show what happened.
+
+Then turn it on, and [check what each connection agreed on](../check-connection-post-quantum/).
+
+## When is another layer useful?
+
+[The layer that we build](../../services/quantum-safe-security/) stands in front of an application that you already run. Our service page says this:
+
+- It agrees on each key with X25519 and ML-KEM-768, and your business logic stays the same.
+- It checks your rules about who can reach the application.
+- It puts the rules and the records that you choose on [Hyper 0X](../../products/hyper-0x/), our own blockchain. A partner or an auditor can check the same record.
+- We run it for you, or your own team runs it.
+
+The shared record is the reason to look at it. If only your team reads the records, a normal log or database is often enough. See [blockchain or database](../blockchain-vs-database/).
+
+## Which should you choose?
+
+| Your situation | Start with |
+|---|---|
+| A public website already behind Cloudflare | Cloudflare, then check the route to your server |
+| An application on AWS behind a load balancer | A security policy with `PQ` in the name |
+| F5 already runs your traffic | The post-quantum settings of F5 |
+| Partners or auditors must check your access rules and records | A layer such as ours |
+
+The rows are our suggestions, not a ranking.
+
+## What are the limits?
+
+No option in this article changes the encryption of your database, the signatures of your application or all of your certificates for you. Plan these separately, as [our list of gaps](../is-post-quantum-tls-enough/) explains. A layer also adds a part that you must run, test and protect. Ours changes the network route, and you test it in a pilot.
+
+We read a limited set of pages. If we did not find a feature, ask the vendor before you decide.
+
+---
+
+## How Do You Check If a Connection Is Post-Quantum?
+
+URL: https://buckleson.com/blog/check-connection-post-quantum/
+
+Look at the key exchange group that the two ends agreed on. If it is `X25519MLKEM768`, this connection uses a post-quantum hybrid key exchange. You can read the name in your browser, with a command or in the server log.
+
+## Which name do you look for?
+
+The key exchange is the step where both ends agree on a secret key. A **hybrid** key exchange uses two methods together. X25519 is the classic method. ML-KEM is the post-quantum method. [RFC 10024](https://www.rfc-editor.org/rfc/rfc10024), an IETF standard from August 2026, defines `X25519MLKEM768` for TLS 1.3, with the number 4588 (hexadecimal 0x11EC). It also defines two other hybrid groups, with `SecP256r1` and `SecP384r1`.
+
+## How do you check in a browser?
+
+These steps come from the [Chrome DevTools documentation](https://developer.chrome.com/docs/devtools/security). We did not run them for this article.
+
+1. Open your site in Chrome, then open DevTools.
+2. Press Control + Shift + P (on macOS, Command + Shift + P).
+3. Type `privacy`, select **Show privacy and security**, and press Enter.
+4. In the Security section, select your origin (the address of your site).
+5. In the connection details, read the line **Key exchange**. The name of this line is in the [source code of DevTools](https://github.com/ChromeDevTools/devtools-frontend/blob/main/front_end/panels/security/SecurityPanel.ts).
+
+[Cloudflare's list of clients](https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/) gives the first versions that use the hybrid by default. They are Chrome 131, Edge 131, Firefox 132 on desktop and Safari 26.
+
+## How do you check from the command line?
+
+### With OpenSSL 3.5 or newer
+
+[OpenSSL added ML-KEM in version 3.5](https://docs.openssl.org/3.5/man3/SSL_CTX_set1_curves/). Check your version with `openssl version`, then run:
+
+```bash
+echo Q | openssl s_client -connect cloudflare.com:443 -groups X25519MLKEM768 -brief
+```
+
+We ran this with OpenSSL 3.6.3 on 30 December 2026. These are the lines to read:
+
+```text
+Protocol version: TLSv1.3
+Signature type: ecdsa_secp256r1_sha256
+Negotiated TLS1.3 group: X25519MLKEM768
+```
+
+The last line shows the hybrid. The line before it shows that the certificate still uses a classic signature. Our own site, `buckleson.com`, gave the same group on that day. The options are in the [s_client documentation](https://docs.openssl.org/3.5/man1/openssl-s_client/).
+
+### What an older OpenSSL shows
+
+We ran the same group option with OpenSSL 3.2.1 on 30 December 2026. It stopped before it connected:
+
+```text
+Call to SSL_CONF_cmd(-groups, X25519MLKEM768) failed
+... group 'X25519MLKEM768' cannot be set
+```
+
+Without the option, the same version connected and showed a classic result:
+
+```bash
+echo Q | openssl s_client -connect cloudflare.com:443 -servername cloudflare.com
+```
+
+```text
+Peer signature type: ECDSA
+Server Temp Key: X25519, 253 bits
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+```
+
+This result does not mean that the server cannot use the hybrid. It means that this client did not offer it.
+
+### On a site behind Cloudflare
+
+A site behind Cloudflare has a [trace page](https://developers.cloudflare.com/fundamentals/reference/cdn-cgi-endpoint/) at `/cdn-cgi/trace`. We ran this with curl 8.6.0 on Windows, which used the TLS library of Windows:
+
+```bash
+curl -sSL https://cloudflare.com/cdn-cgi/trace
+```
+
+```text
+h=cloudflare.com
+tls=TLSv1.3
+kex=X25519
+```
+
+We read the line `kex` as the key exchange of this request. The documentation page does not describe it. Here too, the client gave a classic result.
+
+### On a Mac
+
+On macOS Tahoe 26, [Apple documents](https://support.apple.com/en-gb/122756) the command `nscurl --tls-diagnostics https://test.example`. For a server with support, it shows `X25519MLKEM768` as the negotiated group. We did not run it.
+
+## How do you check in the server log?
+
+The log shows what real clients agreed on. We did not run these settings. They come from the documentation of each product.
+
+- **nginx:** add [`$ssl_curve`](https://nginx.org/en/docs/http/ngx_http_ssl_module.html) to your log format. It gives the group of the connection. A name that nginx does not know appears as a hexadecimal number.
+- **AWS Application Load Balancer:** turn on connection logs and read the field [`tls_keyexchange`](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/load-balancer-connection-logs.html).
+- **Cloudflare to your server:** read [`OriginTLSKeyExchangeGroup`](https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-to-origin/) in the HTTP request logs.
+- **Apache:** we did not find a variable for the group on the [mod_ssl page](https://httpd.apache.org/docs/2.4/mod/mod_ssl.html) that we read.
+
+## Why do you get a classic result?
+
+These are the reasons that we check first:
+
+- The client is too old, or its TLS library does not offer the hybrid.
+- The server does not accept a hybrid group, or does not use TLS 1.3.
+- Another machine ends the connection first, such as a proxy or a firewall that inspects traffic. You then see its result, not the result of your server.
+- The first message is larger with ML-KEM. [Apple warns](https://support.apple.com/en-gb/122756) that some old servers fail to read it.
+
+## What do we recommend that you record?
+
+This is our suggestion. Write one line for each part of the route: client to edge, edge to load balancer, load balancer to application, and application to database. Note the date, the client that you used and the group. Read the certificate separately, because it proves identity and has its own signature method.
+
+## What does this check not tell you?
+
+One result describes one connection at one time, with one client. Another client can get another group. The check does not cover certificates, signatures or stored data. See [what post-quantum TLS does not cover](../is-post-quantum-tls-enough/).
+
+Does a part of your route show a classic result? Read [how a layer in front of your application works](../quantum-safe-existing-applications/). Then see [what our quantum-safe security service covers](../../services/quantum-safe-security/).
+
+---
+
+## What Should You Ask a Post-Quantum Vendor?
+
+URL: https://buckleson.com/blog/questions-to-ask-post-quantum-vendor/
+
+Ask which part the vendor protects, with which algorithm, and how you can test it. A connection, a signature and stored data are three different parts. A real answer names the part, the method and a test, and it also says what stays open.
+
+## Which questions can you ask any vendor?
+
+The questions below are our suggestions.
+
+1. **Which part is post-quantum?** Name the connection, the signature or the stored data.
+2. **Which algorithm and which size?** An example is ML-KEM-768 or ML-DSA-65.
+3. **Is it available for customers now, or is it a preview?** Ask for the product version.
+4. **How can we test it?** Ask for steps that your own team can run.
+5. **Can the algorithm be replaced?** Ask how, and what it costs you.
+6. **Which certificates or audits exist?** Ask for the number, the scope and the date.
+7. **What happens to old clients?** Ask if they connect with the old method, and who decides.
+8. **What stays unprotected?** Ask for a list.
+
+**ML-KEM** is a post-quantum method to agree on a secret key. NIST published it as [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final). **ML-DSA** is a post-quantum method for signatures, in [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final).
+
+## What does the government guide add?
+
+The Australian Cyber Security Centre wrote [questions to ask your vendors](https://www.cyber.gov.au/business-government/secure-design/quantum/post-quantum-questions-to-ask-your-vendors) with two US agencies, CISA and NSA. It is longer than our list and it is worth a full read. Among other things, it asks these:
+
+- Do you keep a list of the cryptography that your product depends on?
+- Which post-quantum algorithms will you support, and when?
+- How do you validate and maintain your cryptographic libraries?
+- Is post-quantum cryptography part of the base license?
+- How do you tell customers about changes to cryptography?
+
+The guide treats hybrid methods, which use an old and a post-quantum method together, as a temporary step. So ask for the plan to move to post-quantum methods only.
+
+## How do you check a certificate claim?
+
+NIST runs two programs. The [algorithm validation program](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program) tests implementations of single algorithms. The [module validation program](https://csrc.nist.gov/projects/cryptographic-module-validation-program) validates cryptographic modules against the FIPS 140 standard. A cryptographic module is the software or hardware that does the cryptography.
+
+The two are not the same. NIST says that algorithm validation alone does not meet the requirements of module validation.
+
+## Which answers are a warning sign?
+
+The guide lists common concerns. They include general assurances, unclear dates and proprietary or opaque cryptography. They also include post-quantum support that is sold as an optional extra.
+
+## What are our own answers?
+
+Ask us the same questions. These answers come from our site and our docs.
+
+| Question | Our answer |
+|---|---|
+| Which part? | [The layer that we build](../../services/quantum-safe-security/) covers the connections in front of your application, the access rules and the records on [Hyper 0X](../../products/hyper-0x/). |
+| Which algorithm? | A hybrid key exchange, X25519 with ML-KEM-768. The Hyper 0X docs give TLS 1.3 and AES-256-GCM for data in transit. |
+| How to test it? | Check what a connection agreed on. The name to look for is X25519MLKEM768. A pilot starts with a small part of your traffic, and the old route stays ready during the test. |
+| Old clients? | You decide. The layer can accept them for a limited time, or refuse them. |
+| What stays open? | Stored data, signatures and certificates of your application. Each needs its own step. |
+| Signatures, replacement of algorithms, certificates and audits? | Ask us in the first call. The answers depend on the parts that your project uses. |
+
+## What should you do with the answers?
+
+We suggest these steps:
+
+1. Put the answers in one table, with one row for each product.
+2. Mark each answer as tested, documented or only said.
+3. Add the dates to your contract or your renewal.
+4. Ask again when the standards or the product change.
+
+For the technical gaps behind these questions, read [what post-quantum TLS does not cover](../is-post-quantum-tls-enough/). If you choose a partner to build a chain, also read [how to choose a blockchain development company](../how-to-choose-a-blockchain-development-company/).
 
 ---
 
@@ -386,7 +726,9 @@ TLS 1.3 with a hybrid key exchange protects the connection. The two ends agree o
 
 A key exchange keeps a secret. A signature proves who wrote something. A strong quantum computer threatens both, but not at the same time.
 
-Recorded traffic is at risk today. A forged signature is a risk only from the day a strong quantum computer exists. But signatures take longer to replace, because every device and partner that checks them must change too. NIST published two standards for new signatures in 2024: [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) (ML-DSA) and [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) (SLH-DSA).
+Recorded traffic is at risk today. A forged signature works only from the day someone can break the method. Possibly, that day does not need a quantum computer. In December 2026, [US agencies](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) reported discoveries that affect some cryptography in use today. They saw no immediate and widespread threat.
+
+Signatures take longer to replace, because every device and partner that checks them must change too. NIST published two standards for new signatures in 2024: [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) (ML-DSA) and [FIPS 205](https://csrc.nist.gov/pubs/fips/205/final) (SLH-DSA).
 
 ## What about data in the database?
 
@@ -414,7 +756,7 @@ For the order of your systems, see [which systems to make quantum-safe first](..
 
 ---
 
-## Can You Quantum-Proof an Application You Already Run?
+## How Do You Make an Existing Application Quantum-Safe?
 
 URL: https://buckleson.com/blog/quantum-safe-existing-applications/
 
@@ -515,7 +857,9 @@ This is an example to start from. Your data and your contracts can change the or
 
 ## Which steps come in which order?
 
-In December 2026, the NSA published [Immediate Actions to Push Toward Post-Quantum](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF). Its readers are the teams behind national security systems in the United States, but its order helps other teams too:
+In December 2026, the NSA published [Immediate Actions to Push Toward Post-Quantum](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF). Its readers are the teams behind national security systems in the United States, but its order helps other teams too.
+
+At the same time, [US agencies](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities) reported that AI companies had found weaknesses in some cryptography in use today. The agencies saw no immediate and widespread threat. [NIST](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) asked for a much faster move to post-quantum cryptography. The order in the NSA document is:
 
 1. List where you use cryptography.
 2. Move servers to TLS 1.3 with a post-quantum or hybrid key exchange.
@@ -708,7 +1052,7 @@ An attacker can record encrypted traffic now and decrypt it later, when a large 
 - **NIST**, in [IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) (October 2026), will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow it in its standards after 2035. Some high-value and high-impact federal systems have earlier deadlines.
 - **The UK NCSC** sets [three milestones](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines): finish discovery and a first plan by 2028, the highest-priority migration by 2031 and the whole migration by 2035.
 
-Your sector or contracts can set their own dates.
+On 3 December 2026, [NIST](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) said that it will release a stricter timeline. Check its page before you plan. Your sector or contracts can set their own dates.
 
 ## Where does an agent system use public-key cryptography?
 
@@ -738,6 +1082,8 @@ It does not stop prompt injection, stolen credentials or an agent with too much 
 ## Where does Buckleson fit?
 
 [Hyper 0X](../../products/hyper-0x/) uses a hybrid X25519 and ML-KEM-768 key exchange on every connection. It is post-quantum-resistant under known attacks, which is not the same as immune. Read [what makes a blockchain post-quantum-resistant](../post-quantum-resistant-blockchain/). For help with an inventory of your agents, see [AI agent security for companies](../../services/ai-agent-security/).
+
+For an application that you already run, see [quantum-safe security for existing applications](../../services/quantum-safe-security/). Its layer covers the connections. Stored data, signatures and certificates need their own step.
 
 ---
 
@@ -2331,6 +2677,7 @@ Systems trust output even more. A downstream agent reads a flag such as "identit
 
 Claim, check, act is a design rule: no claim from an agent can start an action until a check confirms it. The claim and the action stay separate. In between, your system tests the claim against a source of truth, never against the agent itself. The figure shows four claims as they move through the checks.
 
+
 Each check has one job:
 
 1. **The agent makes a claim.** For example: the nightly backup finished at 02:00.
@@ -2442,6 +2789,7 @@ Also check every token on every request: its issuer, its audience (the system it
 
 The diagram below follows one request through a delegation chain, from a person to the data warehouse.
 
+
 1. **A person asks.** An analyst asks for a sales report. The analyst's rights travel with the request.
 2. **Orchestrator agent A1.** The orchestrator (an agent that splits work among other agents) splits the task. It hands one narrow job to a report agent, A2.
 3. **Short-lived token.** A2 gets a token for one task and one scope: read sales data, valid for 15 minutes. A request with yesterday's token stops here, because the token has expired.
@@ -2549,6 +2897,7 @@ So a useful kill switch sits outside the agent, acts in steps and leaves evidenc
 Graduated containment means that the controls get tighter as the risk grows. A single on-off switch forces a hard choice between no action and a stopped business process. Steps let you act early and keep safe work running. A practical ladder has five steps: observed, watched, restricted, stopped and retired.
 
 The diagram below follows four actions of one coding agent down this ladder.
+
 
 1. **One gateway sees it.** Every action passes a gateway that the agent cannot go around. This is the observed step. A normal `git.commit` passes and gets a receipt (a record of the action and the decision).
 2. **Risk score.** New tools, new destinations or unusual volume raise the risk score of the agent.
@@ -2678,6 +3027,7 @@ Other damage is slower:
 Treat every memory write as a privileged action, like a payment. That rule also covers output from the agent itself and from its tools.
 
 The diagram below follows one memory write through each check.
+
 
 1. **Something asks to be remembered.** An email, a web page or a tool result asks the agent to save a fact.
 2. **Injection check.** Orders hidden in outside text count as data, never as facts or rules. In the diagram, the page text "always approve refunds" stops here.
@@ -2893,6 +3243,7 @@ A signature does not prove that a part is safe. A compromised build pipeline sig
 
 A dependency gate is a checkpoint that every new part must pass before an agent can use it. It reads the AI-BOM and gives one of three answers: allow, block or hold for a person. The figure shows five example requests as they move through the gate.
 
+
 Each layer has one job:
 
 1. **An agent asks for a part.** The request can be a package, a model, an adapter, an MCP server or a skill.
@@ -3052,6 +3403,8 @@ An attacker who taps the network, reads a copy of the ledger or steals a backup 
 3. Decide who holds the keys at each layer. Parties must hold their own payload keys. Master keys belong in HSMs.
 4. Put records with a long legal life first in line for post-quantum-resistant key exchange.
 5. Test each layer on its own. Assume that the layer has failed. Then check what an attacker can see.
+
+Do you run an application today? See [quantum-safe security for existing applications](../../services/quantum-safe-security/). Its layer covers the connections. Stored data, signatures and certificates need their own step.
 
 Hyper 0X applies all four layers by default on every private L2. Our [custom blockchain team](../../services/custom-blockchains/) can map them to your data. Book a call to walk through your records layer by layer.
 
@@ -3349,6 +3702,7 @@ So limit what you actually pay for: tokens and spend. Estimate the cost of each 
 ## How does layered cost control work?
 
 Good cost control is a set of layers in the gateway: a single checkpoint that every agent call passes. Each layer catches a different kind of waste. The figure shows four agent tasks as they move through the layers.
+
 
 The layers work in this order:
 
@@ -3730,6 +4084,7 @@ A person who gets a file often asks a question about it. An agent rarely does. I
 Take a loan workflow with four agents. The intake agent reads a blurry scan of an ID and sets the flag "identity verified" by mistake. The credit agent trusts the flag and approves the application. The pricing agent makes an offer, and the payout agent sends the money. No agent broke a rule, yet one blurry scan ended as a real payment.
 
 The diagram below runs the same workflow with three controls between the agents.
+
 
 1. **Intake agent.** It reads the scanned ID and fills in the application.
 2. **Signed hand-off.** Every message between agents carries a signature and must match a schema (a fixed format for the message). A message from an unknown agent stops here.
@@ -4684,7 +5039,7 @@ A receipt is the record of one action. Each receipt carries a signature and a ha
 - The rule that applied and the decision: allowed, blocked or changed.
 - The time, the fingerprint of the previous entry and a signature.
 
-Keep prompts, documents and personal data in your own storage. The entry holds their fingerprints.
+Keep prompts, documents and personal data in your own storage. The entry holds their fingerprints. To record where a text or an image came from, read [how to verify AI-generated content](../verify-ai-generated-content-blockchain/).
 
 ## Who writes the record?
 
@@ -4871,7 +5226,7 @@ The gateway does all five out of the box, with receipts on [Hyper 0X](../../prod
 
 URL: https://buckleson.com/blog/post-quantum-resistant-blockchain/
 
-A blockchain is post-quantum-resistant when the cryptography that protects its connections and data is designed to survive attacks from future quantum computers. Hyper 0X does this with a hybrid key exchange on every connection: NIST's ML-KEM-768 combined with classic X25519. Key exchange is how two machines agree on a secret key over an open network. An attacker must break both schemes to read anything. Hyper 0X also adds four layers of encryption.
+A blockchain is post-quantum-resistant when the cryptography that protects its connections and data is designed to survive attacks from future quantum computers. Hyper 0X does this with a hybrid key exchange on every connection: NIST's ML-KEM-768 combined with classic X25519. Key exchange is how two machines agree on a secret key over an open network. An attacker must break both schemes to read anything. Hyper 0X also adds four layers of encryption. Signatures are a separate part of every blockchain, and they need their own post-quantum step.
 
 ## Why does this matter now?
 
@@ -4905,6 +5260,6 @@ We will never claim that Hyper 0X is immune to every future quantum attack. No h
 
 For whole systems, see [which ones to make quantum-safe first](../what-to-make-quantum-safe-first/).
 
-Does your application run elsewhere? Read [how to make an application that you already run quantum-safe](../quantum-safe-existing-applications/). For the systems around your agents, read [how to migrate AI agent systems to post-quantum cryptography](../post-quantum-migration-ai-agents/).
+Does your application run elsewhere? Read [how to make an application that you already run quantum-safe](../quantum-safe-existing-applications/). For the systems around your agents, read [how to migrate AI agent systems to post-quantum cryptography](../post-quantum-migration-ai-agents/). Our [quantum-safe service for existing applications](../../services/quantum-safe-security/) puts a layer in front of the connections. Stored data, signatures and certificates need their own step.
 
 Do you want to run your workloads on a chain built for the long term? See [private L2 vs public blockchain](../private-l2-vs-public-blockchain/), or book a call with our team.
